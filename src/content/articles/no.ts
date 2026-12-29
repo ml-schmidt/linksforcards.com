@@ -1,5 +1,10 @@
 import type { ArticleCopy } from "@/lib/articles";
 import { spotFakesNo } from "./spot-fakes/no";
+import { raritySymbolsNo } from "./rarity-symbols/no";
+import { holoCardsNo } from "./holo-cards/no";
+import { promoCardsNo } from "./promo-cards/no";
+import { startingSetsNo } from "./starting-sets/no";
+import { cardKindsNo } from "./card-kinds/no";
 
 export function norwegianArticles(): ArticleCopy[] {
   return [
@@ -63,7 +68,7 @@ export function norwegianArticles(): ArticleCopy[] {
           paragraphs: [
             "Et kort som skal bo i en perm, får en sleeve først. [[Å beskytte kortene|/guides/protect-cards]] er notatet om sleeves, sider med ni lommer, sider med fire lommer, og hvor jeg ikke setter en perm. Jeg begynte med en boks fra matbutikken og lærte den fuktige hylla den harde veien. Sleeven er steget jeg ikke hopper over, ikke engang for en common som finnes i hver eneste bulkboks.",
             "[[Å samle med et barn|/guides/collecting-with-a-child]] er notatet jeg bruker når et barn setter seg ved bordet. Én perm, ett oppdrag, og lov til å stoppe. [[Å gi bort en ferdig perm|/guides/donating-cards]] er det som skjer når en perm er ferdig og jeg leverer den fra meg. Jeg leverer en ferdig perm, ikke en neve løse ekstra. Den offentlige listen noterer mottaker og dato.",
-            "Skulle jeg legge igjen én instruks på en lapp, ville den lyde slik. Velg permen sitt oppdrag. Åpne riktig sjekkliste. Sett en sleeve på kortet som fyller et hull. Kryss av raden først når kortet sitter i lommen. Stopp når bordet blir rotete, og begynn neste økt ved samme hull. Resten av disse notatene er den instruksen, skrevet ut for spørsmålet jeg faktisk får: sidestørrelse, bulk, de 151, hele Pokédex, tallet på kortet, oppbevaring, et barn ved bordet, eller en perm som forlater huset.",
+            "Skulle jeg legge igjen én instruks på en lapp, ville den lyde slik. Velg permen sitt oppdrag. Åpne riktig sjekkliste. Sett en sleeve på kortet som fyller et hull. Kryss av raden først når kortet sitter i lommen. Stopp når bordet blir rotete, og begynn neste økt ved samme hull. Resten av disse notatene er den instruksen, skrevet ut for spørsmålet jeg faktisk får: sidestørrelse, bulk, de 151, hele Pokédex, tallet på kortet, oppbevaring, et barn ved bordet, eller en perm som forlater huset. Senere notater tar for seg [[sjeldenhetstegn|/guides/rarity-symbols]], [[holo og reverse holo|/guides/holo-cards]], [[promokort|/guides/promo-cards]], [[sett for en første perm|/guides/starting-sets]] og [[Pokémon-, Trener- og Energikort|/guides/card-kinds]].",
           ],
         },
       ],
@@ -120,7 +125,7 @@ export function norwegianArticles(): ArticleCopy[] {
           heading: "Sortere etter type, når permen ikke er en sjekkliste",
           paragraphs: [
             "Typen er symbolet oppe til høyre på et Pokémon-kort. [[Hjelpen til kortdatabasen|https://support.pokemon.com/hc/en-us/articles/360001025274-How-do-I-use-the-Trading-Card-Game-database]] beskriver det slik: energiikonet for Gress, Ild, Vann og resten. Et barn som vil ha hvert vannkort på én side, sorterer etter type. Det bruker jeg til en spillhaug på bordet. Til en settperm bruker jeg det ikke. Listen er nummerert, og en side med én type skjuler nummeret som mangler.",
-            "Trenere bærer ikke det typeikonet, og basis-Energy er en egen haug. En slik ettermiddag får de kortene en egen stabel, i stedet for å bli tvunget inn under en skapning. Generasjon er den andre rekkefølgen, et spenn i Pokédex, og det er allerede det [[generasjon 1|/collections/generation/1]] er. Sett, nummer, type og generasjon er fire spørsmål. Jeg tar ett per perm. [[Hvordan jeg leser symbolet|/guides/read-a-card]] er hvordan jeg finner ikonet før jeg stoler på stabelen.",
+            "Trenere bærer ikke det typeikonet, og basis-Energy er en egen haug. En slik ettermiddag får de kortene en egen stabel, i stedet for å bli tvunget inn under en skapning. Generasjon er den andre rekkefølgen, et spenn i Pokédex, og det er allerede det [[generasjon 1|/collections/generation/1]] er. Sett, nummer, type og generasjon er fire spørsmål. Jeg tar ett per perm. [[Hvordan jeg leser symbolet|/guides/read-a-card]] er hvordan jeg finner ikonet før jeg stoler på stabelen. [[De tre korttypene|/guides/card-kinds]] forklarer hvorfor Trenere og Energi likevel beholder den nummererte lommen.",
           ],
         },
         {
@@ -182,7 +187,7 @@ export function norwegianArticles(): ArticleCopy[] {
           paragraphs: [
             "Ekstrakort blir i en boks merket med settet, eller i én blandet boks når stabelen er liten. De er ikke søppel. Neste perm trenger ofte kortet jeg nesten ga opp. Jeg holder dem tørre, i en sleeve hvis hjørnet allerede er mykt, og ikke på gulvet. Et mykt hjørne som får ligge løst en uke til, er et hjørne jeg siden må finne en erstatning for, så sleeven går på samme kveld som jeg oppdager det.",
             "Når en perm er ferdig, endrer historien seg. [[En ferdig perm kan forlate huset|/guides/donating-cards]] og gå til et barn. Løse ekstrakort følger ikke med. De blir og fyller neste perm. Det skillet gjør gaven hel og holder sjekklisten ærlig.",
-            "Selve boksen får en kjedelig etikett: settets navn, eller «blandet» hvis jeg ikke har delt den ennå. Jeg merker ikke en boks med et gjett om hva kortene kunne bli solgt for. Jeg har ingen egen boks for «bra» kort og en dunk for «søppel». Det skillet er slik commons forsvinner og hull står åpne. Én gang i måneden tar jeg den blandede boksen, kjører settsorteringen igjen og krymper den. Målet er en mindre spørsmålsstabel, ikke en penere utstilling. Et kort jeg ikke stoler på, fyller ingen rad. [[Å kjenne igjen en forfalskning|/guides/spot-fakes]] er et eget notat. Bulkesken er stedet for de vanlige ekte kortene, og det er de jeg vil ha.",
+            "Selve boksen får en kjedelig etikett: settets navn, eller «blandet» hvis jeg ikke har delt den ennå. Jeg merker ikke en boks med et gjett om hva kortene kunne bli solgt for. Jeg har ingen egen boks for «bra» kort og en dunk for «søppel». Det skillet er slik commons forsvinner og hull står åpne. Én gang i måneden tar jeg den blandede boksen, kjører settsorteringen igjen og krymper den. Målet er en mindre spørsmålsstabel, ikke en penere utstilling. Et kort jeg ikke stoler på, fyller ingen rad. [[Å kjenne igjen en forfalskning|/guides/spot-fakes]] er et eget notat. Bulkesken er stedet for de vanlige ekte kortene, og det er de jeg vil ha. Et promo går til [[sin egen liste|/guides/promo-cards]], og en blank kopi av et nummer som allerede sitter i permen, er [[et holo eller et reverse holo|/guides/holo-cards]], ikke en ny rad.",
           ],
         },
       ],
@@ -336,7 +341,7 @@ export function norwegianArticles(): ArticleCopy[] {
           heading: "Sjeldenhetsmerker er en svak sortering",
           paragraphs: [
             "En sirkel, en diamant og en stjerne har alle vært trykt på kort, og betydningen forskjøv seg da spillet la til sjeldenheter. Jeg holder ingen privat tabell over hva hvert merke betydde hvert år. Tabellen ville blitt lenger enn sorteringen, og den ville likevel ikke fortalt hvilken sjekklisterad som er tom.",
-            "Jeg kaster et blikk på merket bare for å dele en stabel i «lett å sleeve» og «jeg ser to ganger før det går i en lomme». Det er trygghet, ikke katalogisering. [[Å sortere bulk|/guides/bulk-cards]] holder seg til nummeret. Sjeldenhet er hvordan en side ser ut. Nummeret er hvordan en perm blir ferdig. Et matt merke og et glinsende kort kan sitte i samme sett. Jeg lar ikke glansen starte en egen stabel før nummeret er lest.",
+            "Jeg kaster et blikk på merket bare for å dele en stabel i «lett å sleeve» og «jeg ser to ganger før det går i en lomme». Det er trygghet, ikke katalogisering. [[Å sortere bulk|/guides/bulk-cards]] holder seg til nummeret. Sjeldenhet er hvordan en side ser ut. Nummeret er hvordan en perm blir ferdig. Et matt merke og et glinsende kort kan sitte i samme sett. Jeg lar ikke glansen starte en egen stabel før nummeret er lest. Når noen spør hva sirkelen, ruten og stjernen betyr, er [[sjeldenhetstegnene|/guides/rarity-symbols]] notatet. Glans på bildet eller rundt det er [[holo og reverse holo|/guides/holo-cards]]. [[Pokémon, Trener og Energi|/guides/card-kinds]] er hvordan jeg skiller de tre korttypene før jeg stoler på en stabel.",
           ],
         },
         {
@@ -508,7 +513,7 @@ export function norwegianArticles(): ArticleCopy[] {
           heading: "Hvor jeg ber folk begynne å se",
           paragraphs: [
             "[[Base-serien|/collections/series/base]] er starten på den publiserte listen. [[Base|/collections/set/base1]] selv er 9. januar 1999, 102 kort. [[Sjekklisten for generasjon 1|/guides/gen-1-checklist]] forklarer hvorfor de 102 kortene ikke er det samme som de opprinnelige 151 artene. Jeg sender folk til begge sidene med vilje. Forvekslingen er vanlig, og løsningen er bare de to tallene, side om side. 102 og 151 får stå igjen som to tall på en lapp hvis jeg merker at jeg begynner å si dem som om de var samme ting. Det er de ikke. Lappen er billigere enn en feilsortert perm.",
-            "Den andre enden av listen flytter seg når dataene flytter seg. [[Mega Evolution|/collections/set/me1]] finnes i de nåværende dataene som en egen serie. Jeg lenker dit så tidslinjen har en ny dør, ikke fordi et nytt sett er viktigere enn en gammel common. [[Samlingene|/collections]] er samme liste med stolpene. Dette notatet er listen med datoene. [[Mega Evolution—Delta Reign|/collections/set/delta-reign]] står ikke i den listen ennå. Jeg har skrevet en side til permen før samlenumrene finnes, og jeg setter ikke inn en gjettet telling her.",
+            "Den andre enden av listen flytter seg når dataene flytter seg. [[Mega Evolution|/collections/set/me1]] finnes i de nåværende dataene som en egen serie. Jeg lenker dit så tidslinjen har en ny dør, ikke fordi et nytt sett er viktigere enn en gammel common. [[Samlingene|/collections]] er samme liste med stolpene. Dette notatet er listen med datoene. [[Mega Evolution—Delta Reign|/collections/set/delta-reign]] står ikke i den listen ennå. Jeg har skrevet en side til permen før samlenumrene finnes, og jeg setter ikke inn en gjettet telling her. [[Hvilke sett som passer en første perm|/guides/starting-sets]] bruker tellingene på denne tidslinjen. [[Promokort|/guides/promo-cards]] forklarer hvorfor en promoliste står ved siden av en serie uten å ta numrene dens.",
           ],
         },
         {
@@ -543,7 +548,7 @@ export function norwegianArticles(): ArticleCopy[] {
           id: "one-binder",
           heading: "Én perm, med vilje",
           paragraphs: [
-            "Jeg åpner ikke med hele historien om kortspillet. [[Den lange guiden|/guides/collecting-binders]] er til meg, senere, hvis barnet spør hvor de andre permene kom fra. Ved første økt tilbyr jeg ett valg: en settperm for en kort liste, eller [[generasjonspermen for generasjon 1|/collections/generation/1]] med ett kort av hver opprinnelig art. [[Notatet om generasjon 1|/guides/gen-1-checklist]] er versjonen av det valget jeg kan forklare på ett minutt. Ett hundre og femtién skapninger, ett kort hver, et hvilket som helst trykk. Jeg legger bort min egen åpne perm før barnet setter seg. To åpne permer på samme bord blir fort én felles haug, og den haugen har ikke noe oppdrag.",
+            "Jeg åpner ikke med hele historien om kortspillet. [[Den lange guiden|/guides/collecting-binders]] er til meg, senere, hvis barnet spør hvor de andre permene kom fra. Ved første økt tilbyr jeg ett valg: en settperm for en kort liste, eller [[generasjonspermen for generasjon 1|/collections/generation/1]] med ett kort av hver opprinnelig art. [[Notatet om generasjon 1|/guides/gen-1-checklist]] er versjonen av det valget jeg kan forklare på ett minutt. Ett hundre og femtién skapninger, ett kort hver, et hvilket som helst trykk. [[Hvilke sett som passer en første perm|/guides/starting-sets]] er det lengre notatet om de korte listene. Jeg legger bort min egen åpne perm før barnet setter seg. To åpne permer på samme bord blir fort én felles haug, og den haugen har ikke noe oppdrag.",
             "To prosjekter på én gang er slik et barn får et fang fullt av stabler og ingen ferdig side. Jeg har gjort det. Andre økt blir verre, for bordet ser ut som en plikt. Én perm betyr at neste kort har en åpenbar lomme. Åpenbart er vennlig.",
           ],
         },
@@ -585,5 +590,10 @@ export function norwegianArticles(): ArticleCopy[] {
       ],
     },
     spotFakesNo,
+    raritySymbolsNo,
+    holoCardsNo,
+    promoCardsNo,
+    startingSetsNo,
+    cardKindsNo,
   ];
 }

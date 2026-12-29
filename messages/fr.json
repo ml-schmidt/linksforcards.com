@@ -292,7 +292,7 @@
   },
   "guides": {
     "kicker": "Depuis le classeur",
-    "indexIntro": "Une longue note sur ma façon de collectionner, et dix notes plus courtes qui répondent chacune à une question.",
+    "indexIntro": "Une longue note sur ma façon de collectionner, et quinze notes plus courtes qui répondent chacune à une question.",
     "updated": "Mis à jour le {date}",
     "toc": "Sur cette page",
     "pillarLabel": "Commencer ici",
@@ -506,6 +506,11 @@
     "gen1": "[[La liste génération 1|/guides/gen-1-checklist]] couvre les 151 espèces d'origine, et ce n'est pas la même liste qu'un seul set.",
     "set151": "Le set de 2023 qui s'appelle [[151|/collections/set/sv3pt5]] est une autre liste que les 151 espèces d'origine.",
     "sv3pt5": "Cette page est le set de 2023 appelé 151. Les 151 espèces d'origine sont [[la liste génération 1|/guides/gen-1-checklist]].",
-    "homeGive": "Quand un classeur est plein, il part. [[Donner un classeur|/guides/donating-cards]] est cette partie du projet."
+    "homeGive": "Quand un classeur est plein, il part. [[Donner un classeur|/guides/donating-cards]] est cette partie du projet.",
+    "rarity": "[[Ce que veulent dire les symboles de rareté Pokémon|/guides/rarity-symbols]] parle du cercle, du losange et de l'étoile, une fois le numéro de collection lu.",
+    "holo": "[[Holo, reverse holo et carte Pokémon ordinaire|/guides/holo-cards]] est la façon dont je distingue le foil sur l'image du foil sur le reste de la carte.",
+    "promo": "[[Ce qu'est une carte promo Pokémon|/guides/promo-cards]] explique pourquoi cette liste se tient à côté d'une série sans prendre ses numéros.",
+    "starting": "[[Quelles séries Pokémon conviennent à un enfant qui commence un classeur|/guides/starting-sets]] est la façon dont je choisis une liste courte quand un enfant commence.",
+    "kinds": "[[Cartes Pokémon, Dresseur et Énergie|/guides/card-kinds]] est la façon dont je distingue les trois sortes avant qu'une carte arrive dans sa poche."
   }
 }

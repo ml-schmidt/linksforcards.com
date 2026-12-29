@@ -292,7 +292,7 @@
   },
   "guides": {
     "kicker": "Z segregatora",
-    "indexIntro": "Jedna długa notatka o tym, jak zbieram, i dziesięć krótszych notatek, z których każda odpowiada na jedno pytanie.",
+    "indexIntro": "Jedna długa notatka o tym, jak zbieram, i piętnaście krótszych notatek, z których każda odpowiada na jedno pytanie.",
     "updated": "Aktualizacja: {date}",
     "toc": "Na tej stronie",
     "pillarLabel": "Zacznij tutaj",
@@ -506,6 +506,11 @@
     "gen1": "[[Lista kontrolna generacji 1|/guides/gen-1-checklist]] to pierwsze 151 gatunków i nie jest to ta sama lista co jeden set.",
     "set151": "Szukasz setu z 2023 roku o nazwie [[151|/collections/set/sv3pt5]]? To inna lista niż pierwsze 151 gatunków.",
     "sv3pt5": "Ta strona to set z 2023 roku o nazwie 151. Pierwsze 151 gatunków jest w [[liście kontrolnej generacji 1|/guides/gen-1-checklist]].",
-    "homeGive": "Gdy segregator jest pełny, odchodzi. [[Oddanie segregatora|/guides/donating-cards]] to ta część projektu."
+    "homeGive": "Gdy segregator jest pełny, odchodzi. [[Oddanie segregatora|/guides/donating-cards]] to ta część projektu.",
+    "rarity": "[[Co znaczą znaki rzadkości na kartach Pokémon|/guides/rarity-symbols]] mówi o kółku, rombie i gwiazdce, gdy numer kolekcjonerski jest już przeczytany.",
+    "holo": "[[Holo, reverse holo i zwykła karta Pokémon|/guides/holo-cards]] to sposób, w jaki odróżniam folię na obrazku od folii na reszcie karty.",
+    "promo": "[[Czym jest karta promo Pokémon|/guides/promo-cards]] wyjaśnia, czemu ta lista stoi obok setu, nie biorąc jego numerów.",
+    "starting": "[[Które sety Pokémon pasują dziecku, które zaczyna segregator|/guides/starting-sets]] to sposób, w jaki wybieram krótką listę, gdy dziecko zaczyna.",
+    "kinds": "[[Karty Pokémon, Trenera i Energii|/guides/card-kinds]] to sposób, w jaki odróżniam trzy rodzaje, zanim karta trafi do kieszonki."
   }
 }

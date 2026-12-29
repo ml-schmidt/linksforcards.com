@@ -31,6 +31,9 @@ export const dynamic = "force-dynamic";
 
 const SAMPLE = 8;
 
+const PROMO_SETS = new Set(["basep", "np", "dpp", "hsp", "bwp", "xyp", "smp", "swshp", "svp"]);
+const STARTER_SETS = new Set(["cel25", "det1", "dv1", "xy0"]);
+
 function kindLabel(kind: CardKind, m: Messages): string {
   if (kind === "p") return m.checklist.supertypeP;
   if (kind === "t") return m.checklist.supertypeT;
@@ -176,6 +179,10 @@ export default async function SetPage({ params }: { params: Promise<{ locale: st
           m.guideNotes.bulk,
           ...(set.id === "sv3pt5" ? [m.guideNotes.sv3pt5] : []),
           ...(set.id === "base1" ? [m.guideNotes.gen1] : []),
+          ...(PROMO_SETS.has(set.id) ? [m.guideNotes.promo] : []),
+          ...(STARTER_SETS.has(set.id) ? [m.guideNotes.starting] : []),
+          ...(set.id === "base6" ? [m.guideNotes.holo] : []),
+          ...(set.id === "sve" ? [m.guideNotes.kinds] : []),
         ]}
       />
       {relatedSets.length > 0 ? (

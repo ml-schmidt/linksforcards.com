@@ -1,5 +1,10 @@
 import type { ArticleCopy } from "@/lib/articles";
 import { spotFakesDe } from "./spot-fakes/de";
+import { raritySymbolsDe } from "./rarity-symbols/de";
+import { holoCardsDe } from "./holo-cards/de";
+import { promoCardsDe } from "./promo-cards/de";
+import { startingSetsDe } from "./starting-sets/de";
+import { cardKindsDe } from "./card-kinds/de";
 
 export function germanArticles(): ArticleCopy[] {
   return [
@@ -63,7 +68,7 @@ export function germanArticles(): ArticleCopy[] {
           paragraphs: [
             "Eine Karte, die im Ordner leben soll, bekommt zuerst eine Hülle. [[Karten schützen|/guides/protect-cards]] ist die Notiz zu Hüllen, Seiten mit neun Taschen, Seiten mit vier Taschen und den Orten, an die ich einen Ordner nicht stelle. Angefangen habe ich mit einer Blechdose aus dem Supermarkt und das feuchte Regal auf die harte Tour gelernt. Feuchtigkeit sieht man am ersten Abend nicht. Man sieht sie, wenn die Seite einen Sommer später fleckig ist. Die Hülle ist der Schritt, den ich nicht auslasse, auch bei einer gewöhnlichen Karte, die in jeder Bulk-Schachtel liegt.",
             "[[Sammeln mit einem Kind|/guides/collecting-with-a-child]] ist die Notiz, die ich aufschlage, wenn ein Kind sich an den Tisch setzt. Ein Ordner, eine Aufgabe, und die Erlaubnis aufzuhören. [[Einen fertigen Ordner spenden|/guides/donating-cards]] beschreibt, was passiert, wenn ein Ordner vollständig ist und ich ihn abgebe. Ich spende einen fertigen Ordner, keine Handvoll loser Reste. Die öffentliche Liste hält den Empfänger und den Tag fest. Lose Reste bleiben hier und schließen die nächste Zeile. So bleibt das Weitergegebene vollständig, und die Checkliste bleibt ehrlich.",
-            "Müsste ich eine Anweisung auf einen Zettel schreiben, wäre es diese. Die Aufgabe des Ordners festlegen. Die passende Checkliste aufschlagen. Die Karte einhüllen, die ein Loch schließt. Die Zeile erst markieren, wenn die Karte im Fach sitzt. Aufhören, wenn der Tisch unruhig wird, und beim nächsten Mal an demselben Loch weiterarbeiten. Der Rest dieser Notizen ist genau diese Anweisung, ausgeschrieben für die Frage, die tatsächlich kommt: Seitengröße, Bulk, die 151, der ganze Pokédex, die Nummer auf der Karte, das Lager, ein Kind am Tisch oder ein Ordner, der das Haus verlässt.",
+            "Müsste ich eine Anweisung auf einen Zettel schreiben, wäre es diese. Die Aufgabe des Ordners festlegen. Die passende Checkliste aufschlagen. Die Karte einhüllen, die ein Loch schließt. Die Zeile erst markieren, wenn die Karte im Fach sitzt. Aufhören, wenn der Tisch unruhig wird, und beim nächsten Mal an demselben Loch weiterarbeiten. Der Rest dieser Notizen ist genau diese Anweisung, ausgeschrieben für die Frage, die tatsächlich kommt: Seitengröße, Bulk, die 151, der ganze Pokédex, die Nummer auf der Karte, das Lager, ein Kind am Tisch oder ein Ordner, der das Haus verlässt. Spätere Notizen behandeln [[Seltenheitszeichen|/guides/rarity-symbols]], [[Holo und Reverse Holo|/guides/holo-cards]], [[Promokarten|/guides/promo-cards]], [[Sets für einen ersten Ordner|/guides/starting-sets]] und [[Pokémon-, Trainer- und Energiekarten|/guides/card-kinds]].",
           ],
         },
       ],
@@ -120,7 +125,7 @@ export function germanArticles(): ArticleCopy[] {
           heading: "Nach Typ sortieren, wenn der Ordner keine Checkliste ist",
           paragraphs: [
             "Der Typ ist das Zeichen oben rechts auf einer Pokémon-Karte. [[Die Hilfe zur Kartendatenbank|https://support.pokemon.com/hc/en-us/articles/360001025274-How-do-I-use-the-Trading-Card-Game-database]] beschreibt es so: das Energie-Symbol für Pflanze, Feuer, Wasser und den Rest. Ein Kind, das jede Wasserkarte auf einer Seite haben will, sortiert nach Typ. Das nutze ich für einen Spielstapel auf dem Tisch. Für einen Set-Ordner nutze ich es nicht. Die Liste ist nummeriert, und eine Seite eines einzigen Typs versteckt die fehlende Nummer.",
-            "Trainer tragen dieses Typ-Zeichen nicht, und Basis-Energie bleibt ein eigener Stapel. An so einem Nachmittag bekommen diese Karten eigene Haufen, statt unter ein Wesen gezwungen zu werden. Generation ist die andere Ordnung, ein Bereich im Pokédex, und genau das ist [[Generation 1|/collections/generation/1]] schon. Set, Nummer, Typ und Generation sind vier Fragen. Pro Ordner nehme ich eine. [[Wie ich das Zeichen lese|/guides/read-a-card]] zeigt, wo das Symbol sitzt, bevor ich dem Stapel traue.",
+            "Trainer tragen dieses Typ-Zeichen nicht, und Basis-Energie bleibt ein eigener Stapel. An so einem Nachmittag bekommen diese Karten eigene Haufen, statt unter ein Wesen gezwungen zu werden. Generation ist die andere Ordnung, ein Bereich im Pokédex, und genau das ist [[Generation 1|/collections/generation/1]] schon. Set, Nummer, Typ und Generation sind vier Fragen. Pro Ordner nehme ich eine. [[Wie ich das Zeichen lese|/guides/read-a-card]] zeigt, wo das Symbol sitzt, bevor ich dem Stapel traue. [[Die drei Kartenarten|/guides/card-kinds]] erklärt, warum Trainer und Energie trotzdem ihr nummeriertes Fach behalten.",
           ],
         },
         {
@@ -182,7 +187,7 @@ export function germanArticles(): ArticleCopy[] {
           paragraphs: [
             "Der Rest bleibt in einer Schachtel mit dem Set-Namen, oder in einer gemischten Schachtel, wenn der Stapel klein ist. Das ist kein Abfall. Der nächste Ordner braucht oft genau die Karte, die ich fast weggelegt hätte. Ich halte sie trocken, stecke sie in eine Hülle, wenn die Ecke schon weich ist, und lasse sie nicht auf dem Boden liegen. Eine weiche Ecke wird in einer offenen Schachtel nur weicher. Die Hülle ist auch hier der kleinere Aufwand.",
             "Ist ein Ordner fertig, ändert sich die Geschichte. [[Ein fertiger Ordner kann gehen|/guides/donating-cards]], zu einem Kind. Lose Reste gehen nicht mit. Sie bleiben und füllen den nächsten Ordner. Diese Trennung hält die Gabe vollständig und die Checkliste ehrlich. Eine Handvoll lose Karten sieht großzügig aus und kommt als Hausaufgabe an. Ein geschlossener Ordner ist etwas, das jemand aufschlagen kann, ohne meine Lücken zu erben.",
-            "Die Schachtel selbst bekommt ein langweiliges Schild: den Set-Namen, oder gemischt, wenn ich sie noch nicht getrennt habe. Auf das Schild schreibe ich keine Vermutung darüber, was die Karten im Handel tun könnten. Ich führe keine eigene Schachtel für tolle Karten und keine Kiste für Rest. Diese Trennung ist die Art, wie gewöhnliche Karten verschwinden und Löcher offen bleiben. Einmal im Monat nehme ich die gemischte Schachtel, sortiere wieder nach Set und mache sie kleiner. Das Ziel ist ein kleinerer Fragenstapel, keine schönere Ausstellung. Eine Karte, der ich nicht traue, füllt keine Zeile. [[Eine Fälschung erkennen|/guides/spot-fakes]] ist eine eigene Notiz. In der Bulk-Schachtel liegen die gewöhnlichen echten Karten, und genau die will ich.",
+            "Die Schachtel selbst bekommt ein langweiliges Schild: den Set-Namen, oder gemischt, wenn ich sie noch nicht getrennt habe. Auf das Schild schreibe ich keine Vermutung darüber, was die Karten im Handel tun könnten. Ich führe keine eigene Schachtel für tolle Karten und keine Kiste für Rest. Diese Trennung ist die Art, wie gewöhnliche Karten verschwinden und Löcher offen bleiben. Einmal im Monat nehme ich die gemischte Schachtel, sortiere wieder nach Set und mache sie kleiner. Das Ziel ist ein kleinerer Fragenstapel, keine schönere Ausstellung. Eine Karte, der ich nicht traue, füllt keine Zeile. [[Eine Fälschung erkennen|/guides/spot-fakes]] ist eine eigene Notiz. In der Bulk-Schachtel liegen die gewöhnlichen echten Karten, und genau die will ich. Eine Promo kommt auf [[ihre eigene Liste|/guides/promo-cards]], und eine glänzende Kopie einer Nummer, die schon im Ordner sitzt, ist [[ein Holo oder ein Reverse Holo|/guides/holo-cards]], keine neue Zeile.",
           ],
         },
       ],
@@ -336,7 +341,7 @@ export function germanArticles(): ArticleCopy[] {
           heading: "Seltenheitszeichen sortieren schwach",
           paragraphs: [
             "Kreis, Raute und Stern sind allesamt auf Karten gedruckt worden, und die Bedeutung hat sich verschoben, als das Spiel weitere Seltenheiten dazubekommen hat. Ich führe keine private Tabelle, was jedes Zeichen in jedem Jahr bedeutet hat. Die Tabelle wäre länger als das Sortieren und würde mir trotzdem nicht sagen, welche Checklistenzeile leer ist. Dafür reicht ein Blick auf die Kartennummer. Das Zeichen lasse ich Zeichen sein, bis der Stapel schon beim richtigen Set liegt.",
-            "Auf das Zeichen schaue ich nur, um einen Stapel grob in Karten zu teilen, die sich leicht einhüllen lassen, und Karten, bei denen ich zweimal hinsehe. Das ist Bequemlichkeit, keine Katalogarbeit. [[Bulk sortieren|/guides/bulk-cards]] bleibt bei der Nummer. Seltenheit ist, wie eine Seite aussieht. Die Nummer ist, wie ein Ordner fertig wird. Ein Stern auf einer Karte ändert das Fach nicht, das die Liste für diese Nummer vorsieht. Er ändert höchstens, wie ruhig ich die Karte in die Hülle schiebe.",
+            "Auf das Zeichen schaue ich nur, um einen Stapel grob in Karten zu teilen, die sich leicht einhüllen lassen, und Karten, bei denen ich zweimal hinsehe. Das ist Bequemlichkeit, keine Katalogarbeit. [[Bulk sortieren|/guides/bulk-cards]] bleibt bei der Nummer. Seltenheit ist, wie eine Seite aussieht. Die Nummer ist, wie ein Ordner fertig wird. Ein Stern auf einer Karte ändert das Fach nicht, das die Liste für diese Nummer vorsieht. Er ändert höchstens, wie ruhig ich die Karte in die Hülle schiebe. Wenn jemand fragt, was Kreis, Raute und Stern bedeuten, ist [[die Notiz zu den Seltenheitszeichen|/guides/rarity-symbols]] die Antwort. Glanz auf dem Bild oder darum herum ist [[Holo und Reverse Holo|/guides/holo-cards]]. [[Pokémon, Trainer und Energie|/guides/card-kinds]] ist, wie ich die drei Kartenarten unterscheide, bevor ich einem Stapel traue.",
           ],
         },
         {
@@ -508,7 +513,7 @@ export function germanArticles(): ArticleCopy[] {
           heading: "Wo ich zum Hinschauen schicke",
           paragraphs: [
             "Die [[Basis-Serie|/collections/series/base]] ist der Anfang der veröffentlichten Liste. [[Base|/collections/set/base1]] selbst ist der 9. Januar 1999, 102 Karten, Kennung base1. [[Die Checkliste der ersten 151|/guides/gen-1-checklist]] erklärt, warum diese 102 Karten nicht dasselbe sind wie die ursprünglichen 151 Arten. Auf beide Seiten schicke ich mit Absicht. Die Verwechslung ist häufig, und die Korrektur sind nur die beiden Zählungen nebeneinander. Trainer und Energie stecken in den 102. In den 151 stecken Wesen, von Bisasam bis Mew, aus jedem Set.",
-            "Das andere Ende der Liste bewegt sich, wenn die Daten sich bewegen. [[Mega Evolution|/collections/set/me1]] steht in den aktuellen Daten als eigene Serie, Kennung me1. Ich verlinke es, damit die Zeitlinie eine jüngere Tür hat, nicht weil ein neues Set wichtiger wäre als eine alte gewöhnliche Karte. [[Die Sammlungen|/collections]] sind dieselbe Liste mit den Balken. Diese Notiz ist die Liste mit den Daten. Ein Balken sagt, was ich eingetragen habe. Ein Datum sagt, wann das Set in den Daten steht. Beides zusammen ist die Orientierung in einer Schachtel, die mehrere Jahre mischt. [[Mega Evolution—Delta Reign|/collections/set/delta-reign]] steht in dieser Liste noch nicht. Ich habe eine Seite für den Ordner geschrieben, bevor die Kartennummern existieren, und hier setze ich keine geratene Zählung ein.",
+            "Das andere Ende der Liste bewegt sich, wenn die Daten sich bewegen. [[Mega Evolution|/collections/set/me1]] steht in den aktuellen Daten als eigene Serie, Kennung me1. Ich verlinke es, damit die Zeitlinie eine jüngere Tür hat, nicht weil ein neues Set wichtiger wäre als eine alte gewöhnliche Karte. [[Die Sammlungen|/collections]] sind dieselbe Liste mit den Balken. Diese Notiz ist die Liste mit den Daten. Ein Balken sagt, was ich eingetragen habe. Ein Datum sagt, wann das Set in den Daten steht. Beides zusammen ist die Orientierung in einer Schachtel, die mehrere Jahre mischt. [[Mega Evolution—Delta Reign|/collections/set/delta-reign]] steht in dieser Liste noch nicht. Ich habe eine Seite für den Ordner geschrieben, bevor die Kartennummern existieren, und hier setze ich keine geratene Zählung ein. [[Welche Sets zu einem ersten Ordner passen|/guides/starting-sets]] nutzt die Zählungen dieser Zeitlinie. [[Promokarten|/guides/promo-cards]] erklärt, warum eine Promoliste neben einer Serie steht, ohne deren Nummern zu übernehmen.",
           ],
         },
         {
@@ -543,7 +548,7 @@ export function germanArticles(): ArticleCopy[] {
           id: "one-binder",
           heading: "Ein Ordner, mit Absicht",
           paragraphs: [
-            "Ich fange nicht mit der ganzen Geschichte des Kartenspiels an. [[Die lange Übersicht|/guides/collecting-binders]] ist für mich, später, falls das Kind fragt, wo die anderen Ordner herkommen. Beim ersten Sitzen biete ich eine Wahl: einen Set-Ordner für eine kurze Liste oder [[den Ordner zu Generation 1|/collections/generation/1]] mit einer Karte je ursprünglicher Art. [[Die Notiz zu den 151|/guides/gen-1-checklist]] ist die Fassung dieser Wahl, die ich in einer Minute erklären kann. 151 Wesen, eine Karte je Wesen, jeder Druck. Base mit seinen 102 Karten erkläre ich erst, wenn die Frage kommt. Sonst vermischen sich die Zählungen, bevor die erste Seite voll ist.",
+            "Ich fange nicht mit der ganzen Geschichte des Kartenspiels an. [[Die lange Übersicht|/guides/collecting-binders]] ist für mich, später, falls das Kind fragt, wo die anderen Ordner herkommen. Beim ersten Sitzen biete ich eine Wahl: einen Set-Ordner für eine kurze Liste oder [[den Ordner zu Generation 1|/collections/generation/1]] mit einer Karte je ursprünglicher Art. [[Die Notiz zu den 151|/guides/gen-1-checklist]] ist die Fassung dieser Wahl, die ich in einer Minute erklären kann. 151 Wesen, eine Karte je Wesen, jeder Druck. [[Welche Sets zu einem ersten Ordner passen|/guides/starting-sets]] ist die längere Notiz zu den kurzen Listen. Base mit seinen 102 Karten erkläre ich erst, wenn die Frage kommt. Sonst vermischen sich die Zählungen, bevor die erste Seite voll ist.",
             "Zwei Vorhaben zugleich sind die Art, wie ein Kind einen Schoß voller Stapel bekommt und keine fertige Seite. Das habe ich gemacht. Das zweite Sitzen ist schlechter, weil der Tisch wie eine Pflicht aussieht. Ein Ordner heißt: die nächste Karte hat ein offensichtliches Fach. Offensichtlich ist freundlich. Freundlich ist auch, den anderen Ordner zugeklappt zu lassen, auch wenn ich selbst gerade an eine andere Liste denken muss. Die andere Liste hat einen anderen Abend.",
           ],
         },
@@ -585,5 +590,10 @@ export function germanArticles(): ArticleCopy[] {
       ],
     },
     spotFakesDe,
+    raritySymbolsDe,
+    holoCardsDe,
+    promoCardsDe,
+    startingSetsDe,
+    cardKindsDe,
   ];
 }

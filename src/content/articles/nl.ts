@@ -1,5 +1,10 @@
 import type { ArticleCopy } from "@/lib/articles";
 import { spotFakesNl } from "./spot-fakes/nl";
+import { raritySymbolsNl } from "./rarity-symbols/nl";
+import { holoCardsNl } from "./holo-cards/nl";
+import { promoCardsNl } from "./promo-cards/nl";
+import { startingSetsNl } from "./starting-sets/nl";
+import { cardKindsNl } from "./card-kinds/nl";
 
 export function dutchArticles(): ArticleCopy[] {
   return [
@@ -63,7 +68,7 @@ export function dutchArticles(): ArticleCopy[] {
           paragraphs: [
             "Een kaart die in de binder gaat wonen, krijgt eerst een hoes. [[Kaarten beschermen|/guides/protect-cards]] gaat over hoezen, pagina's met negen vakken, pagina's met vier vakken en de plekken waar ik een binder niet zet. Ik ben met een blik uit de supermarkt begonnen en heb de vochtige plank op de harde manier leren kennen. Vocht zie ik de eerste avond niet. Ik zie het als de pagina een zomer later vlekken heeft. De hoes sla ik niet over, ook niet bij een gewone kaart die in elke bulkdoos ligt.",
             "[[Verzamelen met een kind|/guides/collecting-with-a-child]] is de notitie die ik opensla als er een kind aan tafel zit. Eén binder, één taak, en toestemming om te stoppen. [[Een afgewerkte binder weggeven|/guides/donating-cards]] beschrijft wat er gebeurt als een binder compleet is en ik hem doorgeef. Ik geef een afgewerkte binder weg, geen handvol losse restkaarten. De openbare lijst noteert de ontvanger en de datum. Losse rest blijft hier en sluit de volgende regel. Zo is het cadeau compleet en blijft de checklist eerlijk.",
-            "Mocht ik één aanwijzing op een briefje zetten, dan is het deze. Kies de taak van de binder. Sla de bijpassende checklist open. Doe de kaart die een gat sluit in een hoes. Vink de regel pas af als de kaart in het vak zit. Stop als de tafel onrustig wordt, en begin de volgende keer bij hetzelfde gat. De rest van deze notities is die aanwijzing, uitgeschreven voor de vraag die echt komt: paginaformaat, bulk, de 151, de hele Pokédex, het nummer op de kaart, de opslag, een kind aan tafel, of een binder die het huis verlaat.",
+            "Mocht ik één aanwijzing op een briefje zetten, dan is het deze. Kies de taak van de binder. Sla de bijpassende checklist open. Doe de kaart die een gat sluit in een hoes. Vink de regel pas af als de kaart in het vak zit. Stop als de tafel onrustig wordt, en begin de volgende keer bij hetzelfde gat. De rest van deze notities is die aanwijzing, uitgeschreven voor de vraag die echt komt: paginaformaat, bulk, de 151, de hele Pokédex, het nummer op de kaart, de opslag, een kind aan tafel, of een binder die het huis verlaat. Latere notities gaan over [[zeldzaamheidstekens|/guides/rarity-symbols]], [[holo en reverse holo|/guides/holo-cards]], [[promokaarten|/guides/promo-cards]], [[sets voor een eerste binder|/guides/starting-sets]] en [[Pokémon-, Trainer- en Energiekaarten|/guides/card-kinds]].",
           ],
         },
       ],
@@ -120,7 +125,7 @@ export function dutchArticles(): ArticleCopy[] {
           heading: "Op type sorteren, als de binder geen checklist is",
           paragraphs: [
             "Het type is het teken rechtsboven op een Pokémon-kaart. [[De hulp bij de kaartdatabase|https://support.pokemon.com/hc/en-us/articles/360001025274-How-do-I-use-the-Trading-Card-Game-database]] beschrijft het zo: het energie-icoon voor Gras, Vuur, Water en de rest. Een kind dat elke waterkaart op één pagina wil, sorteert op type. Dat gebruik ik voor een speelstapel op tafel. Voor een setbinder gebruik ik het niet. De lijst is genummerd, en een pagina van één type verbergt het ontbrekende nummer.",
-            "Trainers dragen dat type-icoon niet, en basis-Energie blijft een eigen stapel. Op zo'n middag krijgen die kaarten een eigen hoop, in plaats van onder een wezen te worden geduwd. Generatie is de andere volgorde, een stuk van de Pokédex, en dat is al wat [[generatie 1|/collections/generation/1]] doet. Set, nummer, type en generatie zijn vier vragen. Per binder neem ik er één. [[Hoe ik het teken lees|/guides/read-a-card]] laat zien waar het icoon zit, voordat ik de stapel vertrouw.",
+            "Trainers dragen dat type-icoon niet, en basis-Energie blijft een eigen stapel. Op zo'n middag krijgen die kaarten een eigen hoop, in plaats van onder een wezen te worden geduwd. Generatie is de andere volgorde, een stuk van de Pokédex, en dat is al wat [[generatie 1|/collections/generation/1]] doet. Set, nummer, type en generatie zijn vier vragen. Per binder neem ik er één. [[Hoe ik het teken lees|/guides/read-a-card]] laat zien waar het icoon zit, voordat ik de stapel vertrouw. [[De drie soorten kaarten|/guides/card-kinds]] legt uit waarom Trainers en Energie toch hun genummerde vak houden.",
           ],
         },
         {
@@ -182,7 +187,7 @@ export function dutchArticles(): ArticleCopy[] {
           paragraphs: [
             "De rest blijft in een doos met de setnaam, of in één gemengde doos als de stapel klein is. Dat is geen afval. De volgende binder heeft vaak net de kaart nodig die ik bijna had weggelegd. Ik houd ze droog, doe ze in een hoes als de hoek al zacht is, en laat ze niet op de vloer liggen. Een zachte hoek wordt in een open doos alleen zachter. De hoes is ook hier de kleinere handeling.",
             "Is een binder af, dan verandert het verhaal. [[Een afgewerkte binder mag weg|/guides/donating-cards]], naar een kind. Losse rest gaat niet mee. Die blijft en vult de volgende binder. Die scheiding houdt het cadeau compleet en de checklist eerlijk. Een handvol losse kaarten oogt gul en komt aan als huiswerk. Een dichte binder kan iemand openslaan zonder mijn gaten te erven.",
-            "De doos zelf krijgt een saai etiket: de setnaam, of gemengd als ik haar nog niet heb gesplitst. Op het etiket schrijf ik geen gok over wat de kaarten in de handel zouden doen. Ik heb geen aparte doos voor mooie kaarten en geen bak voor rest. Die scheiding is hoe gewone kaarten verdwijnen en gaten open blijven. Eens per maand neem ik de gemengde doos, sorteer weer op set en maak haar kleiner. Het doel is een kleinere twijfelstapel, geen mooiere uitstalling. Een kaart die ik niet vertrouw, vult geen regel. [[Een vervalsing herkennen|/guides/spot-fakes]] is een aparte notitie. In de bulkdoos liggen de gewone echte kaarten, en die wil ik.",
+            "De doos zelf krijgt een saai etiket: de setnaam, of gemengd als ik haar nog niet heb gesplitst. Op het etiket schrijf ik geen gok over wat de kaarten in de handel zouden doen. Ik heb geen aparte doos voor mooie kaarten en geen bak voor rest. Die scheiding is hoe gewone kaarten verdwijnen en gaten open blijven. Eens per maand neem ik de gemengde doos, sorteer weer op set en maak haar kleiner. Het doel is een kleinere twijfelstapel, geen mooiere uitstalling. Een kaart die ik niet vertrouw, vult geen regel. [[Een vervalsing herkennen|/guides/spot-fakes]] is een aparte notitie. In de bulkdoos liggen de gewone echte kaarten, en die wil ik. Een promo gaat naar [[zijn eigen lijst|/guides/promo-cards]], en een glanzende kopie van een nummer dat al in de binder zit, is [[een holo of een reverse holo|/guides/holo-cards]], geen nieuwe regel.",
           ],
         },
       ],
@@ -336,7 +341,7 @@ export function dutchArticles(): ArticleCopy[] {
           heading: "Zeldzaamheidstekens sorteren zwak",
           paragraphs: [
             "Cirkel, ruit en ster zijn allemaal op kaarten gedrukt, en de betekenis is verschoven toen het spel meer zeldzaamheden kreeg. Ik houd geen eigen tabel bij van wat elk teken in elk jaar betekende. De tabel zou langer zijn dan het sorteren en me nog steeds niet zeggen welke checklistregel leeg is. Daarvoor volstaat een blik op het kaartnummer. Het teken laat ik teken zijn tot de stapel al bij de juiste set ligt.",
-            "Naar het teken kijk ik alleen om een stapel grof te scheiden in kaarten die makkelijk in een hoes gaan en kaarten waarbij ik twee keer kijk. Dat is gemak, geen cataloguswerk. [[Bulk sorteren|/guides/bulk-cards]] blijft bij het nummer. Zeldzaamheid is hoe een pagina oogt. Het nummer is hoe een binder afkomt. Een ster op een kaart verandert het vak niet dat de lijst voor dat nummer voorziet. Hij verandert hooguit hoe rustig ik de kaart in de hoes schuif.",
+            "Naar het teken kijk ik alleen om een stapel grof te scheiden in kaarten die makkelijk in een hoes gaan en kaarten waarbij ik twee keer kijk. Dat is gemak, geen cataloguswerk. [[Bulk sorteren|/guides/bulk-cards]] blijft bij het nummer. Zeldzaamheid is hoe een pagina oogt. Het nummer is hoe een binder afkomt. Een ster op een kaart verandert het vak niet dat de lijst voor dat nummer voorziet. Hij verandert hooguit hoe rustig ik de kaart in de hoes schuif. Als iemand vraagt wat cirkel, ruit en ster betekenen, is [[de notitie over zeldzaamheidstekens|/guides/rarity-symbols]] het antwoord. Glans op het plaatje of eromheen is [[holo en reverse holo|/guides/holo-cards]]. [[Pokémon, Trainer en Energie|/guides/card-kinds]] is hoe ik de drie soorten kaarten uit elkaar houd voordat ik een stapel vertrouw.",
           ],
         },
         {
@@ -508,7 +513,7 @@ export function dutchArticles(): ArticleCopy[] {
           heading: "Waar ik mensen naartoe stuur om te kijken",
           paragraphs: [
             "De [[Base-serie|/collections/series/base]] is het begin van de gepubliceerde lijst. [[Base|/collections/set/base1]] zelf is 9 januari 1999, 102 kaarten, aanduiding base1. [[De checklist van de eerste 151|/guides/gen-1-checklist]] legt uit waarom die 102 kaarten niet hetzelfde zijn als de oorspronkelijke 151 soorten. Naar beide pagina's stuur ik met opzet. De verwarring komt vaak voor, en de correctie is alleen de twee tellingen naast elkaar. Trainers en energie zitten in de 102. In de 151 zitten wezens, van Bulbasaur tot Mew, uit elke set.",
-            "Het andere eind van de lijst beweegt als de gegevens bewegen. [[Mega Evolution|/collections/set/me1]] staat in de huidige gegevens als eigen serie, aanduiding me1. Ik verwijs ernaar zodat de tijdlijn een recente deur heeft, niet omdat een nieuwe set belangrijker zou zijn dan een oude gewone kaart. [[De verzamelingen|/collections]] zijn dezelfde lijst met de balken. Deze notitie is de lijst met de datums. Een balk zegt wat ik heb vastgelegd. Een datum zegt wanneer de set in de gegevens staat. Samen is dat de oriëntatie in een doos die meerdere jaren mengt. [[Mega Evolution—Delta Reign|/collections/set/delta-reign]] staat nog niet in deze lijst. Ik heb een pagina voor de binder geschreven voordat de kaartnummers bestaan, en hier zet ik geen geraden telling neer.",
+            "Het andere eind van de lijst beweegt als de gegevens bewegen. [[Mega Evolution|/collections/set/me1]] staat in de huidige gegevens als eigen serie, aanduiding me1. Ik verwijs ernaar zodat de tijdlijn een recente deur heeft, niet omdat een nieuwe set belangrijker zou zijn dan een oude gewone kaart. [[De verzamelingen|/collections]] zijn dezelfde lijst met de balken. Deze notitie is de lijst met de datums. Een balk zegt wat ik heb vastgelegd. Een datum zegt wanneer de set in de gegevens staat. Samen is dat de oriëntatie in een doos die meerdere jaren mengt. [[Mega Evolution—Delta Reign|/collections/set/delta-reign]] staat nog niet in deze lijst. Ik heb een pagina voor de binder geschreven voordat de kaartnummers bestaan, en hier zet ik geen geraden telling neer. [[Welke sets bij een eerste binder passen|/guides/starting-sets]] gebruikt de tellingen van deze tijdlijn. [[Promokaarten|/guides/promo-cards]] legt uit waarom een promolijst naast een serie staat zonder haar nummers over te nemen.",
           ],
         },
         {
@@ -543,7 +548,7 @@ export function dutchArticles(): ArticleCopy[] {
           id: "one-binder",
           heading: "Eén binder, met opzet",
           paragraphs: [
-            "Ik begin niet met de hele geschiedenis van het kaartspel. [[De lange gids|/guides/collecting-binders]] is voor mij, later, als het kind vraagt waar de andere binders vandaan komen. Bij de eerste zit bied ik één keuze: een setbinder voor een korte lijst, of [[de binder van generatie 1|/collections/generation/1]] met één kaart per oorspronkelijke soort. [[De notitie over de 151|/guides/gen-1-checklist]] is de versie van die keuze die ik in een minuut kan uitleggen. 151 wezens, één kaart per wezen, elke druk. Base met zijn 102 kaarten leg ik pas uit als de vraag komt. Anders lopen de tellingen door elkaar voordat de eerste pagina vol is.",
+            "Ik begin niet met de hele geschiedenis van het kaartspel. [[De lange gids|/guides/collecting-binders]] is voor mij, later, als het kind vraagt waar de andere binders vandaan komen. Bij de eerste zit bied ik één keuze: een setbinder voor een korte lijst, of [[de binder van generatie 1|/collections/generation/1]] met één kaart per oorspronkelijke soort. [[De notitie over de 151|/guides/gen-1-checklist]] is de versie van die keuze die ik in een minuut kan uitleggen. 151 wezens, één kaart per wezen, elke druk. [[Welke sets bij een eerste binder passen|/guides/starting-sets]] is de langere notitie over die korte lijsten. Base met zijn 102 kaarten leg ik pas uit als de vraag komt. Anders lopen de tellingen door elkaar voordat de eerste pagina vol is.",
             "Twee karweien tegelijk zijn hoe een kind een schoot vol stapels krijgt en geen afgewerkte pagina. Dat heb ik gedaan. De tweede zit is slechter, omdat de tafel op een opdracht lijkt. Eén binder betekent: de volgende kaart heeft een vanzelfsprekend vak. Vanzelfsprekend is vriendelijk. Vriendelijk is ook de andere binder dicht te laten, ook als ik zelf net aan een andere lijst moet denken. Die andere lijst heeft een andere avond.",
           ],
         },
@@ -585,5 +590,10 @@ export function dutchArticles(): ArticleCopy[] {
       ],
     },
     spotFakesNl,
+    raritySymbolsNl,
+    holoCardsNl,
+    promoCardsNl,
+    startingSetsNl,
+    cardKindsNl,
   ];
 }

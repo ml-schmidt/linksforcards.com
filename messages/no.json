@@ -292,7 +292,7 @@
   },
   "guides": {
     "kicker": "Fra permen",
-    "indexIntro": "Ett langt notat om hvordan jeg samler, og ti kortere notater som hver svarer på ett spørsmål.",
+    "indexIntro": "Ett langt notat om hvordan jeg samler, og femten kortere notater som hver svarer på ett spørsmål.",
     "updated": "Oppdatert {date}",
     "toc": "På denne siden",
     "pillarLabel": "Start her",
@@ -506,6 +506,11 @@
     "gen1": "[[Gen 1-sjekklisten|/guides/gen-1-checklist]] er de opprinnelige 151 artene, og det er ikke den samme listen som ett sett.",
     "set151": "Leter du etter 2023-settet som heter [[151|/collections/set/sv3pt5]]? Det er en annen liste enn de opprinnelige 151 artene.",
     "sv3pt5": "Denne siden er 2023-settet som heter 151. De opprinnelige 151 artene er [[gen 1-sjekklisten|/guides/gen-1-checklist]].",
-    "homeGive": "Når en perm er full, drar den videre. [[Å gi en perm videre|/guides/donating-cards]] er den delen av prosjektet."
+    "homeGive": "Når en perm er full, drar den videre. [[Å gi en perm videre|/guides/donating-cards]] er den delen av prosjektet.",
+    "rarity": "[[Hva sjeldenhetstegnene på Pokémon-kort betyr|/guides/rarity-symbols]] handler om sirkelen, ruten og stjernen, etter at samlenummeret er lest.",
+    "holo": "[[Holo, reverse holo og et vanlig Pokémon-kort|/guides/holo-cards]] er hvordan jeg skiller folie på bildet fra folie på resten av kortet.",
+    "promo": "[[Hva et promo-Pokémon-kort er|/guides/promo-cards]] forklarer hvorfor denne listen står ved siden av et sett uten å ta numrene.",
+    "starting": "[[Hvilke Pokémon-sett som passer et barn som begynner en perm|/guides/starting-sets]] er hvordan jeg velger en kort liste når et barn begynner.",
+    "kinds": "[[Pokémon-, Trener- og Energikort|/guides/card-kinds]] er hvordan jeg skiller de tre typene før et kort når faget sitt."
   }
 }
