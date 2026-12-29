@@ -1,5 +1,10 @@
 import type { ArticleCopy } from "@/lib/articles";
 import { spotFakesEs } from "./spot-fakes/es";
+import { raritySymbolsEs } from "./rarity-symbols/es";
+import { holoCardsEs } from "./holo-cards/es";
+import { promoCardsEs } from "./promo-cards/es";
+import { startingSetsEs } from "./starting-sets/es";
+import { cardKindsEs } from "./card-kinds/es";
 
 export function spanishArticles(): ArticleCopy[] {
   return [
@@ -63,7 +68,7 @@ export function spanishArticles(): ArticleCopy[] {
           paragraphs: [
             "Una carta que vive en una carpeta recibe primero una funda. [[Proteger las cartas|/guides/protect-cards]] habla de fundas, páginas de nueve bolsillos, páginas de cuatro y de los sitios donde no guardo una carpeta. Empecé con una lata del supermercado. La balda húmeda me lo enseñó. La funda es el paso que no me salto, ni siquiera con una común que aparece en cada caja de bulk.",
             "[[Coleccionar con un niño|/guides/collecting-with-a-child]] es la nota que uso cuando un niño se sienta a la mesa. Una carpeta, un trabajo y permiso para parar. [[Entregar una carpeta terminada|/guides/donating-cards]] cuenta qué pasa cuando una carpeta está completa y la entrego. Entrego una carpeta terminada, no un puñado de cartas sueltas. La lista pública anota quién la recibió y la fecha. Un proyecto a medias se queda en casa.",
-            "Si tuviera que dejar una instrucción en un papel, sería esta. Elegir el trabajo de la carpeta. Abrir la lista que le corresponde. Poner funda a la carta que cierra un hueco. Marcar la línea solo cuando la carta ya está en el bolsillo. Parar cuando la mesa se llena de montones y empezar la siguiente vez en el mismo hueco. El resto de estas notas es esa instrucción, escrita para la pregunta que de verdad me hacen: el tamaño de página, el bulk, las 151, el Pokédex entero, el número de la carta, el guardado, un niño a la mesa o una carpeta que sale de casa.",
+            "Si tuviera que dejar una instrucción en un papel, sería esta. Elegir el trabajo de la carpeta. Abrir la lista que le corresponde. Poner funda a la carta que cierra un hueco. Marcar la línea solo cuando la carta ya está en el bolsillo. Parar cuando la mesa se llena de montones y empezar la siguiente vez en el mismo hueco. El resto de estas notas es esa instrucción, escrita para la pregunta que de verdad me hacen: el tamaño de página, el bulk, las 151, el Pokédex entero, el número de la carta, el guardado, un niño a la mesa o una carpeta que sale de casa. Las notas siguientes tratan los [[símbolos de rareza|/guides/rarity-symbols]], el [[holo y el reverse holo|/guides/holo-cards]], las [[cartas promo|/guides/promo-cards]], los [[sets para una primera carpeta|/guides/starting-sets]] y las [[cartas Pokémon, Entrenador y Energía|/guides/card-kinds]].",
           ],
         },
       ],
@@ -120,7 +125,7 @@ export function spanishArticles(): ArticleCopy[] {
           heading: "Ordenar por tipo, cuando el archivador no es una lista",
           paragraphs: [
             "El tipo es el símbolo de arriba a la derecha en una carta de Pokémon. [[La ayuda de la base de cartas|https://support.pokemon.com/hc/en-us/articles/360001025274-How-do-I-use-the-Trading-Card-Game-database]] lo describe así: el icono de energía de Planta, Fuego, Agua y el resto. Un niño que quiere todas las cartas de Agua en una página ordena por tipo. Eso lo uso para un montón de juego en la mesa. No lo uso para ordenar un archivador de set. La lista va numerada, y una página de un solo tipo esconde el número que falta.",
-            "Los Entrenadores no llevan ese icono de tipo, y la Energía básica es un montón aparte. En una tarde de orden por tipo, esas cartas tienen su pila, en vez de quedar forzadas bajo una criatura. La generación es el otro orden, un tramo del Pokédex, y eso es ya lo que hace la [[generación 1|/collections/generation/1]]. Set, número, tipo y generación son cuatro preguntas. Elijo una por archivador. [[Cómo leo el símbolo|/guides/read-a-card]] es cómo encuentro el icono antes de fiarme del montón.",
+            "Los Entrenadores no llevan ese icono de tipo, y la Energía básica es un montón aparte. En una tarde de orden por tipo, esas cartas tienen su pila, en vez de quedar forzadas bajo una criatura. La generación es el otro orden, un tramo del Pokédex, y eso es ya lo que hace la [[generación 1|/collections/generation/1]]. Set, número, tipo y generación son cuatro preguntas. Elijo una por archivador. [[Cómo leo el símbolo|/guides/read-a-card]] es cómo encuentro el icono antes de fiarme del montón. [[Las tres clases de carta|/guides/card-kinds]] explica por qué los Entrenadores y las Energías siguen teniendo su bolsillo numerado.",
           ],
         },
         {
@@ -182,7 +187,7 @@ export function spanishArticles(): ArticleCopy[] {
           paragraphs: [
             "Las que sobran se quedan en una caja etiquetada con el set, o en una sola caja mezclada si el montón es pequeño. No son basura. La carpeta siguiente suele necesitar la carta que estuve a punto de soltar. Las guardo secas, en una funda si la esquina ya está blanda, y fuera del suelo.",
             "Cuando una carpeta está terminada, la historia cambia. [[Una carpeta terminada puede irse|/guides/donating-cards]] hacia un niño. Las cartas sueltas no se van con ella. Se quedan y llenan la siguiente. Ese corte mantiene el regalo completo y mantiene la lista honesta. Un puñado de repetidas al lado de una carpeta terminada parece generoso y llega como deberes.",
-            "La caja misma lleva una etiqueta aburrida: el nombre del set, o «mezcla» si todavía no la he separado. No etiqueto una caja con una suposición de lo que las cartas podrían sacar en una venta. No tengo una caja para las cartas «buenas» y un cubo para la «basura». Ese corte es la forma en que desaparecen las comunes y los huecos se quedan abiertos. Una vez al mes cojo la caja mezclada, repito el orden por set y la achico. El objetivo es un montón de dudas más pequeño, no un expositor más bonito. Una carta en la que no confío no cierra una línea. [[Detectar una falsificación|/guides/spot-fakes]] es una nota aparte. La caja de bulk es el sitio de las cartas corrientes y de verdad, y esas son las que quiero.",
+            "La caja misma lleva una etiqueta aburrida: el nombre del set, o «mezcla» si todavía no la he separado. No etiqueto una caja con una suposición de lo que las cartas podrían sacar en una venta. No tengo una caja para las cartas «buenas» y un cubo para la «basura». Ese corte es la forma en que desaparecen las comunes y los huecos se quedan abiertos. Una vez al mes cojo la caja mezclada, repito el orden por set y la achico. El objetivo es un montón de dudas más pequeño, no un expositor más bonito. Una carta en la que no confío no cierra una línea. [[Detectar una falsificación|/guides/spot-fakes]] es una nota aparte. La caja de bulk es el sitio de las cartas corrientes y de verdad, y esas son las que quiero. Una promo va a [[su propia lista|/guides/promo-cards]], y una copia brillante de un número ya colocado es [[un holo o un reverse holo|/guides/holo-cards]], no una línea nueva.",
           ],
         },
       ],
@@ -336,7 +341,7 @@ export function spanishArticles(): ArticleCopy[] {
           heading: "Las marcas de rareza ordenan mal",
           paragraphs: [
             "Un círculo, un rombo y una estrella se han impreso en cartas, y el significado se movió a medida que el juego añadía rarezas. No guardo una tabla privada de lo que cada marca quería decir cada año. La tabla sería más larga que el orden, y seguiría sin decirme qué línea de la lista está vacía. Ese trabajo se lo dejo a quien escribe la historia de los símbolos.",
-            "Miro la marca solo para separar un montón en «fácil de enfundar» y «miraré dos veces antes de meterla en un bolsillo». Es comodidad, no catalogación. [[Ordenar el bulk|/guides/bulk-cards]] se queda con el número. La rareza es el aspecto de una página. El número es la forma en que una carpeta se termina. Una estrella no cierra una línea por sí sola.",
+            "Miro la marca solo para separar un montón en «fácil de enfundar» y «miraré dos veces antes de meterla en un bolsillo». Es comodidad, no catalogación. [[Ordenar el bulk|/guides/bulk-cards]] se queda con el número. La rareza es el aspecto de una página. El número es la forma en que una carpeta se termina. Una estrella no cierra una línea por sí sola. Cuando alguien pregunta qué significan el círculo, el rombo y la estrella, [[los símbolos de rareza|/guides/rarity-symbols]] es la nota. Un brillo en la imagen o alrededor es [[holo y reverse holo|/guides/holo-cards]]. [[Pokémon, Entrenador y Energía|/guides/card-kinds]] es cómo distingo las tres clases de carta antes de fiarme de un montón.",
           ],
         },
         {
@@ -508,7 +513,7 @@ export function spanishArticles(): ArticleCopy[] {
           heading: "Por dónde digo que se empiece a mirar",
           paragraphs: [
             "La [[serie Base|/collections/series/base]] es el principio de la lista publicada. [[Base|/collections/set/base1]] en sí es el 9 de enero de 1999, 102 cartas. [[La lista de la generación 1|/guides/gen-1-checklist]] explica por qué esas 102 cartas no son lo mismo que las 151 especies originales. Mando a la gente a las dos páginas a propósito. La confusión es habitual, y el arreglo es simplemente las dos cuentas, una al lado de la otra. Una cuenta cartas. La otra cuenta especies.",
-            "El otro extremo de la lista se mueve cuando se mueven los datos. [[Mega Evolution|/collections/set/me1]] está en los datos actuales como serie propia. Lo enlazo para que la cronología tenga una puerta reciente, no porque un set nuevo sea más importante que una común vieja. La [[página de colecciones|/collections]] es la misma lista con las barras de avance. Esta nota es la lista con las fechas. Las barras dicen por dónde voy. Las fechas dicen cuándo salió el set. [[Mega Evolution—Delta Reign|/collections/set/delta-reign]] todavía no está en esa lista. Escribí una página para el archivador antes de que existan los números, y aquí no meto una cuenta adivinada.",
+            "El otro extremo de la lista se mueve cuando se mueven los datos. [[Mega Evolution|/collections/set/me1]] está en los datos actuales como serie propia. Lo enlazo para que la cronología tenga una puerta reciente, no porque un set nuevo sea más importante que una común vieja. La [[página de colecciones|/collections]] es la misma lista con las barras de avance. Esta nota es la lista con las fechas. Las barras dicen por dónde voy. Las fechas dicen cuándo salió el set. [[Mega Evolution—Delta Reign|/collections/set/delta-reign]] todavía no está en esa lista. Escribí una página para el archivador antes de que existan los números, y aquí no meto una cuenta adivinada. [[Qué sets sirven para una primera carpeta|/guides/starting-sets]] usa las cuentas de esta cronología. [[Las cartas promo|/guides/promo-cards]] explica por qué una lista promo está junto a una serie sin tomar sus números.",
           ],
         },
         {
@@ -543,7 +548,7 @@ export function spanishArticles(): ArticleCopy[] {
           id: "one-binder",
           heading: "Una carpeta, a propósito",
           paragraphs: [
-            "No abro con toda la historia del juego de cartas. [[La guía larga|/guides/collecting-binders]] es para mí, más tarde, si el niño pregunta de dónde salieron las otras carpetas. En la primera sesión ofrezco una sola elección: una carpeta de set para una lista corta, o [[la carpeta de la generación 1|/collections/generation/1]] con una carta de cada especie original. [[La nota de la generación 1|/guides/gen-1-checklist]] es la versión de esa elección que puedo explicar en un minuto. Ciento cincuenta y una criaturas, una carta cada una, cualquier impresión.",
+            "No abro con toda la historia del juego de cartas. [[La guía larga|/guides/collecting-binders]] es para mí, más tarde, si el niño pregunta de dónde salieron las otras carpetas. En la primera sesión ofrezco una sola elección: una carpeta de set para una lista corta, o [[la carpeta de la generación 1|/collections/generation/1]] con una carta de cada especie original. [[La nota de la generación 1|/guides/gen-1-checklist]] es la versión de esa elección que puedo explicar en un minuto. Ciento cincuenta y una criaturas, una carta cada una, cualquier impresión. [[Qué sets sirven para una primera carpeta|/guides/starting-sets]] es la nota más larga sobre esas listas cortas.",
             "Dos proyectos a la vez es la forma de que un niño acabe con el regazo lleno de montones y ninguna página terminada. Ya lo he hecho. La segunda sesión es peor, porque la mesa parece una tarea. Una carpeta quiere decir que la carta siguiente tiene un bolsillo obvio. Lo obvio es una amabilidad. Quito el otro proyecto de la mesa antes de sentarnos, para no tener que decir que no a un montón que yo mismo dejé a la vista.",
           ],
         },
@@ -585,5 +590,10 @@ export function spanishArticles(): ArticleCopy[] {
       ],
     },
     spotFakesEs,
+    raritySymbolsEs,
+    holoCardsEs,
+    promoCardsEs,
+    startingSetsEs,
+    cardKindsEs,
   ];
 }

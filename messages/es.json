@@ -292,7 +292,7 @@
   },
   "guides": {
     "kicker": "Desde la carpeta",
-    "indexIntro": "Una nota larga sobre cómo colecciono, y diez notas más cortas que responden cada una a una pregunta.",
+    "indexIntro": "Una nota larga sobre cómo colecciono, y quince notas más cortas que responden cada una a una pregunta.",
     "updated": "Actualizado el {date}",
     "toc": "En esta página",
     "pillarLabel": "Empieza aquí",
@@ -506,6 +506,11 @@
     "gen1": "[[La lista de la generación 1|/guides/gen-1-checklist]] son las 151 especies originales, y no es la misma lista que un solo set.",
     "set151": "¿Buscas la expansión de 2023 llamada [[151|/collections/set/sv3pt5]]? Es otra lista, distinta de las 151 especies originales.",
     "sv3pt5": "Esta página es el set de 2023 llamado 151. Las 151 especies originales están en [[la lista de la generación 1|/guides/gen-1-checklist]].",
-    "homeGive": "Cuando una carpeta está llena, se va. [[Entregar una carpeta|/guides/donating-cards]] es esa parte del proyecto."
+    "homeGive": "Cuando una carpeta está llena, se va. [[Entregar una carpeta|/guides/donating-cards]] es esa parte del proyecto.",
+    "rarity": "[[Qué significan los símbolos de rareza de las cartas Pokémon|/guides/rarity-symbols]] habla del círculo, el rombo y la estrella, después de leer el número de colección.",
+    "holo": "[[Holo, reverse holo y una carta Pokémon sencilla|/guides/holo-cards]] es cómo distingo el foil de la imagen del foil del resto de la carta.",
+    "promo": "[[Qué es una carta promo Pokémon|/guides/promo-cards]] explica por qué esta lista está junto a un set sin tomar sus números.",
+    "starting": "[[Qué sets Pokémon sirven para un niño que empieza una carpeta|/guides/starting-sets]] es cómo elijo una lista corta cuando un niño empieza.",
+    "kinds": "[[Cartas Pokémon, Entrenador y Energía|/guides/card-kinds]] es cómo distingo las tres clases antes de que una carta llegue a su bolsillo."
   }
 }

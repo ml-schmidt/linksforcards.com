@@ -292,7 +292,7 @@
   },
   "guides": {
     "kicker": "Aus dem Ordner",
-    "indexIntro": "Eine lange Notiz, wie ich sammle, und zehn kürzere Notizen, die je eine Frage beantworten.",
+    "indexIntro": "Eine lange Notiz, wie ich sammle, und fünfzehn kürzere Notizen, die je eine Frage beantworten.",
     "updated": "Aktualisiert am {date}",
     "toc": "Auf dieser Seite",
     "pillarLabel": "Hier anfangen",
@@ -506,6 +506,11 @@
     "gen1": "[[Die Gen-1-Checkliste|/guides/gen-1-checklist]] sind die ursprünglichen 151 Arten, und das ist nicht dieselbe Liste wie ein Set.",
     "set151": "Wer das Set von 2023 namens [[151|/collections/set/sv3pt5]] sucht: das ist eine andere Liste als die ursprünglichen 151 Arten.",
     "sv3pt5": "Diese Seite ist das Set von 2023 namens 151. Die ursprünglichen 151 Arten sind [[die Gen-1-Checkliste|/guides/gen-1-checklist]].",
-    "homeGive": "Wenn ein Ordner voll ist, geht er weg. [[Einen Ordner weitergeben|/guides/donating-cards]] ist dieser Teil des Projekts."
+    "homeGive": "Wenn ein Ordner voll ist, geht er weg. [[Einen Ordner weitergeben|/guides/donating-cards]] ist dieser Teil des Projekts.",
+    "rarity": "[[Was die Seltenheitszeichen auf Pokémon-Karten bedeuten|/guides/rarity-symbols]] sind Kreis, Raute und Stern, nachdem die Sammelnummer gelesen ist.",
+    "holo": "[[Holo, Reverse Holo und eine schlichte Pokémon-Karte|/guides/holo-cards]] ist, wie ich Folie auf dem Bild von Folie auf dem Rest der Karte unterscheide.",
+    "promo": "[[Was eine Promo-Pokémon-Karte ist|/guides/promo-cards]] erklärt, warum diese Liste neben einem Set steht, ohne dessen Nummern zu übernehmen.",
+    "starting": "[[Welche Pokémon-Sets zu einem Kind passen, das einen Ordner beginnt|/guides/starting-sets]] ist, wie ich eine kurze Liste wähle, wenn ein Kind anfängt.",
+    "kinds": "[[Pokémon-, Trainer- und Energiekarten|/guides/card-kinds]] ist, wie ich die drei Arten unterscheide, bevor eine Karte in ihr Fach kommt."
   }
 }

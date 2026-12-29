@@ -1,5 +1,10 @@
 import type { ArticleCopy } from "@/lib/articles";
 import { spotFakesSv } from "./spot-fakes/sv";
+import { raritySymbolsSv } from "./rarity-symbols/sv";
+import { holoCardsSv } from "./holo-cards/sv";
+import { promoCardsSv } from "./promo-cards/sv";
+import { startingSetsSv } from "./starting-sets/sv";
+import { cardKindsSv } from "./card-kinds/sv";
 
 export function swedishArticles(): ArticleCopy[] {
   return [
@@ -63,7 +68,7 @@ export function swedishArticles(): ArticleCopy[] {
           paragraphs: [
             "Ett kort som ska bo i en pärm får en sleeve först. [[Att skydda korten|/guides/protect-cards]] är anteckningen om sleeves, sidor med nio fickor, sidor med fyra fickor och var jag inte ställer en pärm. Jag började med en burk från mataffären och lärde mig den fuktiga hyllan den hårda vägen. Sleeven är steget jag inte hoppar över, inte ens för en common som finns i varenda bulklåda.",
             "[[Att samla med ett barn|/guides/collecting-with-a-child]] är anteckningen jag använder när ett barn sätter sig vid bordet. En pärm, ett uppdrag och lov att sluta. [[Att ge bort en färdig pärm|/guides/donating-cards]] är det som händer när en pärm är klar och jag lämnar över den. Jag lämnar över en färdig pärm, inte en näve lösa extra. Den offentliga listan noterar mottagaren och datumet.",
-            "Om jag skulle lämna en enda instruktion på en lapp skulle den lyda så här. Välj pärmens uppdrag. Öppna rätt checklista. Sätt en sleeve på kortet som fyller ett hål. Markera raden först när kortet sitter i fickan. Sluta när bordet blir rörigt, och börja nästa sittning vid samma hål. Resten av de här anteckningarna är den instruktionen, utskriven för frågan jag faktiskt får: sidstorlek, bulk, de 151, hela Pokédex, numret på kortet, förvaring, ett barn vid bordet, eller en pärm som lämnar huset.",
+            "Om jag skulle lämna en enda instruktion på en lapp skulle den lyda så här. Välj pärmens uppdrag. Öppna rätt checklista. Sätt en sleeve på kortet som fyller ett hål. Markera raden först när kortet sitter i fickan. Sluta när bordet blir rörigt, och börja nästa sittning vid samma hål. Resten av de här anteckningarna är den instruktionen, utskriven för frågan jag faktiskt får: sidstorlek, bulk, de 151, hela Pokédex, numret på kortet, förvaring, ett barn vid bordet, eller en pärm som lämnar huset. Senare anteckningar tar upp [[sällsynthetstecken|/guides/rarity-symbols]], [[holo och reverse holo|/guides/holo-cards]], [[promokort|/guides/promo-cards]], [[set för en första pärm|/guides/starting-sets]] och [[Pokémon-, Tränar- och Energikort|/guides/card-kinds]].",
           ],
         },
       ],
@@ -120,7 +125,7 @@ export function swedishArticles(): ArticleCopy[] {
           heading: "Sortera efter typ, när pärmen inte är en checklista",
           paragraphs: [
             "Typen är symbolen uppe till höger på ett Pokémon-kort. [[Hjälpen till kortdatabasen|https://support.pokemon.com/hc/en-us/articles/360001025274-How-do-I-use-the-Trading-Card-Game-database]] beskriver den så: energiikonen för Gräs, Eld, Vatten och resten. Ett barn som vill ha varje vattenkort på en sida sorterar efter typ. Det använder jag till en spelhog på bordet. Till en setpärm använder jag det inte. Listan är numrerad, och en sida med en enda typ gömmer det nummer som saknas.",
-            "Tränare bär inte den typikonen, och bas-Energy är en egen hög. En sådan eftermiddag får de korten en egen trave, i stället för att tvingas in under en varelse. Generation är den andra ordningen, ett spann i Pokédex, och det är redan det [[generation 1|/collections/generation/1]] är. Set, nummer, typ och generation är fyra frågor. Jag tar en per pärm. [[Hur jag läser symbolen|/guides/read-a-card]] är hur jag hittar ikonen innan jag litar på traven.",
+            "Tränare bär inte den typikonen, och bas-Energy är en egen hög. En sådan eftermiddag får de korten en egen trave, i stället för att tvingas in under en varelse. Generation är den andra ordningen, ett spann i Pokédex, och det är redan det [[generation 1|/collections/generation/1]] är. Set, nummer, typ och generation är fyra frågor. Jag tar en per pärm. [[Hur jag läser symbolen|/guides/read-a-card]] är hur jag hittar ikonen innan jag litar på traven. [[De tre kortslagen|/guides/card-kinds]] förklarar varför Tränare och Energi ändå behåller sin numrerade ficka.",
           ],
         },
         {
@@ -182,7 +187,7 @@ export function swedishArticles(): ArticleCopy[] {
           paragraphs: [
             "Extrakort stannar i en låda märkt med setet, eller i en blandad låda när traven är liten. De är inte sopor. Nästa pärm behöver ofta kortet jag nästan gav upp. Jag håller dem torra, i en sleeve om hörnet redan är mjukt, och inte på golvet. Ett mjukt hörn som får ligga löst en vecka till är ett hörn jag sedan får leta ersättare till, så sleeven åker på samma kväll som jag märker det.",
             "När en pärm är färdig ändras historien. [[En färdig pärm kan lämna huset|/guides/donating-cards]] och gå till ett barn. Lösa extrakort följer inte med. De stannar och fyller nästa pärm. Den delningen gör gåvan hel och håller checklistan ärlig.",
-            "Själva lådan får en tråkig etikett: setets namn, eller «blandat» om jag inte har delat den ännu. Jag märker inte en låda med en gissning om vad korten skulle kunna säljas för. Jag har ingen separat låda för «bra» kort och en tunna för «skräp». Den delningen är så commons försvinner och hål står öppna. En gång i månaden tar jag den blandade lådan, kör setsorteringen igen och krymper den. Målet är en mindre frågetrave, inte en snyggare uppvisning. Ett kort jag inte litar på fyller ingen rad. [[Att känna igen en förfalskning|/guides/spot-fakes]] är en egen not. Bulklådan är platsen för de vanliga riktiga korten, och det är de jag vill ha.",
+            "Själva lådan får en tråkig etikett: setets namn, eller «blandat» om jag inte har delat den ännu. Jag märker inte en låda med en gissning om vad korten skulle kunna säljas för. Jag har ingen separat låda för «bra» kort och en tunna för «skräp». Den delningen är så commons försvinner och hål står öppna. En gång i månaden tar jag den blandade lådan, kör setsorteringen igen och krymper den. Målet är en mindre frågetrave, inte en snyggare uppvisning. Ett kort jag inte litar på fyller ingen rad. [[Att känna igen en förfalskning|/guides/spot-fakes]] är en egen not. Bulklådan är platsen för de vanliga riktiga korten, och det är de jag vill ha. Ett promo går till [[sin egen lista|/guides/promo-cards]], och en blank kopia av ett nummer som redan sitter i pärmen är [[ett holo eller ett reverse holo|/guides/holo-cards]], inte en ny rad.",
           ],
         },
       ],
@@ -336,7 +341,7 @@ export function swedishArticles(): ArticleCopy[] {
           heading: "Sällsynthetsmärken är en svag sortering",
           paragraphs: [
             "En cirkel, en diamant och en stjärna har alla tryckts på kort, och betydelsen försköts när spelet lade till sällsyntheter. Jag håller ingen privat tabell över vad varje märke betydde varje år. Tabellen skulle bli längre än sorteringen, och den skulle ändå inte tala om vilken checklistarad som är tom.",
-            "Jag kastar en blick på märket bara för att dela en trave i «lätt att sleeva» och «jag tittar två gånger innan det åker i en ficka». Det är trygghet, inte katalogisering. [[Att sortera bulk|/guides/bulk-cards]] håller sig till numret. Sällsynthet är hur en sida ser ut. Numret är hur en pärm blir färdig. Ett blankt märke och ett glansigt kort kan sitta i samma set. Jag låter inte glansen starta en egen trave innan numret är läst.",
+            "Jag kastar en blick på märket bara för att dela en trave i «lätt att sleeva» och «jag tittar två gånger innan det åker i en ficka». Det är trygghet, inte katalogisering. [[Att sortera bulk|/guides/bulk-cards]] håller sig till numret. Sällsynthet är hur en sida ser ut. Numret är hur en pärm blir färdig. Ett blankt märke och ett glansigt kort kan sitta i samma set. Jag låter inte glansen starta en egen trave innan numret är läst. När någon frågar vad cirkeln, romben och stjärnan betyder är [[sällsynthetstecknen|/guides/rarity-symbols]] anteckningen. Glans på bilden eller runt den är [[holo och reverse holo|/guides/holo-cards]]. [[Pokémon, Tränare och Energi|/guides/card-kinds]] är hur jag skiljer de tre kortslagen åt innan jag litar på en trave.",
           ],
         },
         {
@@ -508,7 +513,7 @@ export function swedishArticles(): ArticleCopy[] {
           heading: "Var jag ber folk börja titta",
           paragraphs: [
             "[[Base-serien|/collections/series/base]] är början på den publicerade listan. [[Base|/collections/set/base1]] själv är 9 januari 1999, 102 kort. [[Checklistan för generation 1|/guides/gen-1-checklist]] förklarar varför de 102 korten inte är samma sak som de ursprungliga 151 arterna. Jag skickar folk till båda sidorna med flit. Förväxlingen är vanlig och lösningen är bara de två antalen, sida vid sida. 102 och 151 får stå kvar som två tal på en lapp om jag märker att jag börjar säga dem som om de vore samma sak. De är inte samma sak. Lappen är billigare än en felsorterad pärm.",
-            "Andra änden av listan rör sig när datat rör sig. [[Mega Evolution|/collections/set/me1]] finns i det nuvarande datat som en egen serie. Jag länkar dit så att tidslinjen har en ny dörr, inte för att ett nytt set är viktigare än en gammal common. [[Samlingarna|/collections]] är samma lista med staplarna. Den här anteckningen är listan med datumen. [[Mega Evolution—Delta Reign|/collections/set/delta-reign]] finns inte i den listan än. Jag har skrivit en sida till pärmen innan samlarnumren finns, och jag sätter inte in en gissad räkning här.",
+            "Andra änden av listan rör sig när datat rör sig. [[Mega Evolution|/collections/set/me1]] finns i det nuvarande datat som en egen serie. Jag länkar dit så att tidslinjen har en ny dörr, inte för att ett nytt set är viktigare än en gammal common. [[Samlingarna|/collections]] är samma lista med staplarna. Den här anteckningen är listan med datumen. [[Mega Evolution—Delta Reign|/collections/set/delta-reign]] finns inte i den listan än. Jag har skrivit en sida till pärmen innan samlarnumren finns, och jag sätter inte in en gissad räkning här. [[Vilka set som passar en första pärm|/guides/starting-sets]] använder räkningarna på den här tidslinjen. [[Promokort|/guides/promo-cards]] förklarar varför en promolista står bredvid en serie utan att ta dess nummer.",
           ],
         },
         {
@@ -543,7 +548,7 @@ export function swedishArticles(): ArticleCopy[] {
           id: "one-binder",
           heading: "En pärm, med flit",
           paragraphs: [
-            "Jag öppnar inte med hela historien om kortspelet. [[Den långa guiden|/guides/collecting-binders]] är till mig, senare, om barnet frågar var de andra pärmarna kom från. Vid första sittningen erbjuder jag ett val: en setpärm för en kort lista, eller [[generationspärmen för generation 1|/collections/generation/1]] med ett kort av varje ursprunglig art. [[Anteckningen om generation 1|/guides/gen-1-checklist]] är versionen av det valet jag kan förklara på en minut. Etthundrafemtioett varelser, ett kort var, vilket tryck som helst. Jag lägger undan min egen öppna pärm innan barnet sätter sig. Två öppna pärmar på samma bord blir snabbt en gemensam hög, och den högen har inget uppdrag.",
+            "Jag öppnar inte med hela historien om kortspelet. [[Den långa guiden|/guides/collecting-binders]] är till mig, senare, om barnet frågar var de andra pärmarna kom från. Vid första sittningen erbjuder jag ett val: en setpärm för en kort lista, eller [[generationspärmen för generation 1|/collections/generation/1]] med ett kort av varje ursprunglig art. [[Anteckningen om generation 1|/guides/gen-1-checklist]] är versionen av det valet jag kan förklara på en minut. Etthundrafemtioett varelser, ett kort var, vilket tryck som helst. [[Vilka set som passar en första pärm|/guides/starting-sets]] är den längre anteckningen om de korta listorna. Jag lägger undan min egen öppna pärm innan barnet sätter sig. Två öppna pärmar på samma bord blir snabbt en gemensam hög, och den högen har inget uppdrag.",
             "Två projekt på en gång är så ett barn får ett knä fullt av travar och ingen färdig sida. Jag har gjort det. Andra sittningen blir värre, för bordet ser ut som en syssla. En pärm betyder att nästa kort har en uppenbar ficka. Uppenbart är snällt.",
           ],
         },
@@ -585,5 +590,10 @@ export function swedishArticles(): ArticleCopy[] {
       ],
     },
     spotFakesSv,
+    raritySymbolsSv,
+    holoCardsSv,
+    promoCardsSv,
+    startingSetsSv,
+    cardKindsSv,
   ];
 }

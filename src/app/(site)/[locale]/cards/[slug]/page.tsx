@@ -131,7 +131,7 @@ export default async function CardPage({ params }: { params: Promise<{ locale: s
       <GuideNotes
         locale={locale}
         heading={m.guideNotes.heading}
-        notes={[m.guideNotes.read, m.guideNotes.protect, m.guideNotes.fakes]}
+        notes={[m.guideNotes.read, m.guideNotes.rarity, m.guideNotes.holo, m.guideNotes.kinds, m.guideNotes.protect, m.guideNotes.fakes]}
       />
       <SiteLinks locale={locale} m={m} current={view.path} />
     </>

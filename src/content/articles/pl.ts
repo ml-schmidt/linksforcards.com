@@ -1,5 +1,10 @@
 import type { ArticleCopy } from "@/lib/articles";
 import { spotFakesPl } from "./spot-fakes/pl";
+import { raritySymbolsPl } from "./rarity-symbols/pl";
+import { holoCardsPl } from "./holo-cards/pl";
+import { promoCardsPl } from "./promo-cards/pl";
+import { startingSetsPl } from "./starting-sets/pl";
+import { cardKindsPl } from "./card-kinds/pl";
 
 export function polishArticles(): ArticleCopy[] {
   return [
@@ -63,7 +68,7 @@ export function polishArticles(): ArticleCopy[] {
           paragraphs: [
             "Karta, która ma mieszkać w segregatorze, dostaje najpierw koszulkę. [[Ochrona kart|/guides/protect-cards]] to notatka o koszulkach, stronach z dziewięcioma kieszonkami, stronach z czterema kieszonkami i o tym, gdzie segregatora nie stawiam. Zaczynałem od puszki ze sklepu spożywczego i wilgotnej półki nauczyłem się na własnej skórze. Koszulki nie pomijam nawet przy zwykłej karcie, która jest w każdym pudełku bulk.",
             "[[Zbieranie z dzieckiem|/guides/collecting-with-a-child]] to notatka, po którą sięgam, kiedy dziecko siada przy stole. Jeden segregator, jedno zadanie i zgoda na koniec. [[Oddawanie gotowego segregatora|/guides/donating-cards]] opisuje chwilę, gdy segregator jest skończony i przekazuję go dalej. Przekazuję gotowy segregator, nie garść luźnych dodatków. Publiczna lista zapisuje odbiorcę i datę.",
-            "Gdybym zostawiał jedną instrukcję na kartce, brzmiałaby tak. Wybierz zadanie segregatora. Otwórz właściwą listę kontrolną. Nałóż koszulkę na kartę, która zamyka dziurę. Zaznacz rząd dopiero wtedy, gdy karta siedzi w kieszonce. Skończ, kiedy stół robi się bałaganem, i zacznij następnym razem od tej samej dziury. Reszta tych notatek jest tą instrukcją, rozpisaną pod pytanie, które naprawdę słyszę: rozmiar strony, bulk, te 151, cały Pokédex, numer na karcie, przechowywanie, dziecko przy stole albo segregator, który wychodzi z domu. Kartka zostaje na stole do następnego razu. Nie otwieram nowego setu tego samego wieczoru tylko dlatego, że ręce są jeszcze ciepłe. Ciepła ręka to zły powód, żeby otwierać drugi segregator, kiedy w pierwszym wciąż jest dziura.",
+            "Gdybym zostawiał jedną instrukcję na kartce, brzmiałaby tak. Wybierz zadanie segregatora. Otwórz właściwą listę kontrolną. Nałóż koszulkę na kartę, która zamyka dziurę. Zaznacz rząd dopiero wtedy, gdy karta siedzi w kieszonce. Skończ, kiedy stół robi się bałaganem, i zacznij następnym razem od tej samej dziury. Reszta tych notatek jest tą instrukcją, rozpisaną pod pytanie, które naprawdę słyszę: rozmiar strony, bulk, te 151, cały Pokédex, numer na karcie, przechowywanie, dziecko przy stole albo segregator, który wychodzi z domu. Późniejsze notatki mówią o [[znakach rzadkości|/guides/rarity-symbols]], o [[holo i reverse holo|/guides/holo-cards]], o [[kartach promo|/guides/promo-cards]], o [[setach na pierwszy segregator|/guides/starting-sets]] i o [[kartach Pokémon, Trenera i Energii|/guides/card-kinds]]. Kartka zostaje na stole do następnego razu. Nie otwieram nowego setu tego samego wieczoru tylko dlatego, że ręce są jeszcze ciepłe. Ciepła ręka to zły powód, żeby otwierać drugi segregator, kiedy w pierwszym wciąż jest dziura.",
           ],
         },
       ],
@@ -120,7 +125,7 @@ export function polishArticles(): ArticleCopy[] {
           heading: "Sortowanie według typu, gdy segregator nie jest listą",
           paragraphs: [
             "Typ to symbol w prawym górnym rogu karty Pokémon. [[Pomoc do bazy kart|https://support.pokemon.com/hc/en-us/articles/360001025274-How-do-I-use-the-Trading-Card-Game-database]] opisuje go tak: ikona energii dla Trawy, Ognia, Wody i reszty. Dziecko, które chce każdą kartę wody na jednej stronie, sortuje według typu. Tego używam do stosu do gry na stole. Do segregatora setu tego nie używam. Lista jest numerowana, a strona jednego typu chowa brakujący numer.",
-            "Trenerzy nie noszą tej ikony typu, a podstawowa Energia zostaje osobnym stosem. Takiego popołudnia te karty dostają własny stos, zamiast być wciskane pod stwora. Generacja to inny porządek, zakres Pokédexa, i właśnie tym jest już [[generacja 1|/collections/generation/1]]. Set, numer, typ i generacja to cztery pytania. Biorę jedno na segregator. [[Jak czytam symbol|/guides/read-a-card]] pokazuje, gdzie jest ikona, zanim zaufam stosowi.",
+            "Trenerzy nie noszą tej ikony typu, a podstawowa Energia zostaje osobnym stosem. Takiego popołudnia te karty dostają własny stos, zamiast być wciskane pod stwora. Generacja to inny porządek, zakres Pokédexa, i właśnie tym jest już [[generacja 1|/collections/generation/1]]. Set, numer, typ i generacja to cztery pytania. Biorę jedno na segregator. [[Jak czytam symbol|/guides/read-a-card]] pokazuje, gdzie jest ikona, zanim zaufam stosowi. [[Trzy rodzaje kart|/guides/card-kinds]] wyjaśnia, czemu Trenerzy i Energie i tak zostają w swojej numerowanej kieszonce.",
           ],
         },
         {
@@ -184,7 +189,7 @@ export function polishArticles(): ArticleCopy[] {
             "Zapas zostaje w pudełku opisanym nazwą setu albo w jednym mieszanym pudełku, kiedy stos jest mały. To nie śmieci. Następny segregator często potrzebuje karty, z której prawie zrezygnowałem. Trzymam je sucho, w koszulce jeśli róg jest już miękki, i nie na podłodze. Miękki róg, który poleży luzem jeszcze tydzień, to róg, do którego potem szukam zastępstwa, więc koszulka wchodzi tego samego wieczoru, kiedy to zauważę.",
             "Kiedy segregator jest gotowy, historia się zmienia. [[Gotowy segregator może wyjść z domu|/guides/donating-cards]] i trafić do dziecka. Luźny zapas nie idzie z nim. Zostaje i wypełnia następny. Ten podział robi z podarku całość i trzyma listę kontrolną w prawdzie.",
             "Samemu pudełku daję nudną etykietę: nazwę setu albo słowo «mieszane», jeśli jeszcze go nie rozdzieliłem. Nie opisuję pudełka domysłem, za ile karty dałoby się sprzedać. Nie mam osobnego pudełka na karty «dobre» i kosza na «śmieci». Taki podział sprawia, że zwykłe karty znikają, a dziury zostają otwarte. Raz w miesiącu biorę mieszane pudełko, robię sortowanie według setu jeszcze raz i je zmniejszam. Celem jest mniejszy stos pytań, nie ładniejsza wystawa. Mniejszy stos pytań jest jedynym celem miesiąca. Ładny stos, którego nie sprawdziłem, nie jest postępem. Sprawdzenie jest chwilą, w której karta albo zamyka rząd, albo wraca do pudełka.",
-            "Po miesięcznym przejściu dopisuję na pudełku dzień i set, który został w połowie. Nie dopisuję domysłu, co w stosie jest warte zachodu. Następny raz zaczyna się od tej kartki. Mały stos, który mieści się w jednym woreczku, dostaje tę samą kartkę co pudełko. Mały stos ginie na dnie dużego łatwiej niż duży, a właśnie stamtąd zwykle wychodzi brakująca zwykła karta. Nie łączę dwóch setów w jednym woreczku, żeby oszczędzić miejsce. Miejsce jest na półce. Pomieszanie kosztuje następny wieczór. Karta, której nie ufam, nie zamyka rzędu. [[Rozpoznawanie fałszywki|/guides/spot-fakes]] to osobna notatka. W pudełku bulk leżą zwykłe prawdziwe karty i właśnie tych chcę.",
+            "Po miesięcznym przejściu dopisuję na pudełku dzień i set, który został w połowie. Nie dopisuję domysłu, co w stosie jest warte zachodu. Następny raz zaczyna się od tej kartki. Mały stos, który mieści się w jednym woreczku, dostaje tę samą kartkę co pudełko. Mały stos ginie na dnie dużego łatwiej niż duży, a właśnie stamtąd zwykle wychodzi brakująca zwykła karta. Nie łączę dwóch setów w jednym woreczku, żeby oszczędzić miejsce. Miejsce jest na półce. Pomieszanie kosztuje następny wieczór. Karta, której nie ufam, nie zamyka rzędu. [[Rozpoznawanie fałszywki|/guides/spot-fakes]] to osobna notatka. W pudełku bulk leżą zwykłe prawdziwe karty i właśnie tych chcę. Promo idzie na [[własną listę|/guides/promo-cards]], a błyszcząca kopia numeru, który już siedzi w segregatorze, to [[holo albo reverse holo|/guides/holo-cards]], nie nowy rząd.",
           ],
         },
       ],
@@ -340,7 +345,7 @@ export function polishArticles(): ArticleCopy[] {
           heading: "Znaki rzadkości sortują słabo",
           paragraphs: [
             "Kółko, romb i gwiazdka były drukowane na kartach, a znaczenie przesuwało się, kiedy gra dokładała rzadkości. Nie trzymam prywatnej tabeli, co który znak znaczył w którym roku. Tabela byłaby dłuższa niż sortowanie i tak nie powiedziałaby, który rząd listy kontrolnej jest pusty.",
-            "Zerkam na znak tylko po to, żeby podzielić stos na «łatwo włożyć w koszulkę» i «spojrzę dwa razy, zanim pójdzie do kieszonki». To ostrożność, nie katalog. [[Sortowanie bulk|/guides/bulk-cards]] zostaje przy numerze. Rzadkość jest tym, jak strona wygląda. Numer jest tym, jak segregator się kończy. Matowy znak i błyszcząca karta mogą siedzieć w tym samym secie. Nie pozwalam, żeby połysk założył własny stos, zanim numer zostanie przeczytany. Połysk może zostać w tym samym stosie co matowa karta. Set nie dzieli się według wyglądu. Wygląd jest radością strony dopiero wtedy, gdy numer jest już właściwy.",
+            "Zerkam na znak tylko po to, żeby podzielić stos na «łatwo włożyć w koszulkę» i «spojrzę dwa razy, zanim pójdzie do kieszonki». To ostrożność, nie katalog. [[Sortowanie bulk|/guides/bulk-cards]] zostaje przy numerze. Rzadkość jest tym, jak strona wygląda. Numer jest tym, jak segregator się kończy. Matowy znak i błyszcząca karta mogą siedzieć w tym samym secie. Nie pozwalam, żeby połysk założył własny stos, zanim numer zostanie przeczytany. Połysk może zostać w tym samym stosie co matowa karta. Set nie dzieli się według wyglądu. Wygląd jest radością strony dopiero wtedy, gdy numer jest już właściwy. Kiedy ktoś pyta, co znaczą kółko, romb i gwiazdka, [[znaki rzadkości|/guides/rarity-symbols]] są tą notatką. Połysk na obrazku albo wokół niego to [[holo i reverse holo|/guides/holo-cards]]. [[Pokémon, Trener i Energia|/guides/card-kinds]] to sposób, w jaki odróżniam trzy rodzaje kart, zanim zaufam stosowi.",
           ],
         },
         {
@@ -515,7 +520,7 @@ export function polishArticles(): ArticleCopy[] {
           heading: "Od czego proszę ludzi, żeby zaczęli oglądać",
           paragraphs: [
             "[[Seria Base|/collections/series/base]] jest początkiem opublikowanej listy. Sam [[Base|/collections/set/base1]] to 9 stycznia 1999, 102 karty. [[Lista kontrolna generacji 1|/guides/gen-1-checklist]] wyjaśnia, czemu te 102 karty nie są tym samym co pierwsze 151 gatunków. Wysyłam ludzi na obie strony celowo. Pomylenie jest częste, a naprawa to tylko te dwie liczby, obok siebie. 102 i 151 zostają dwiema liczbami na kartce, jeśli złapię się na tym, że zaczynam mówić o nich jak o jednej rzeczy. Nie są jedną rzeczą. Kartka jest tańsza niż źle posortowany segregator. Trzymam kartkę obok strony setu, dopóki te dwie liczby już mi się nie mieszają. Potem kartka może zniknąć. Do tej pory dwie liczby zostają w dwóch miejscach.",
-            "Drugi koniec listy rusza się, kiedy ruszają się dane. [[Mega Evolution|/collections/set/me1]] jest w obecnych danych jako własna seria. Linkuję tam, żeby oś czasu miała świeże drzwi, nie dlatego, że nowy set jest ważniejszy od starej zwykłej karty. [[Kolekcje|/collections]] to ta sama lista z paskami. Ta notatka jest listą z datami. [[Mega Evolution—Delta Reign|/collections/set/delta-reign]] nie ma jeszcze na tej liście. Napisałem stronę segregatora, zanim istnieją numery kolekcjonerskie, i nie wstawiam tu zgadniętej liczby.",
+            "Drugi koniec listy rusza się, kiedy ruszają się dane. [[Mega Evolution|/collections/set/me1]] jest w obecnych danych jako własna seria. Linkuję tam, żeby oś czasu miała świeże drzwi, nie dlatego, że nowy set jest ważniejszy od starej zwykłej karty. [[Kolekcje|/collections]] to ta sama lista z paskami. Ta notatka jest listą z datami. [[Mega Evolution—Delta Reign|/collections/set/delta-reign]] nie ma jeszcze na tej liście. Napisałem stronę segregatora, zanim istnieją numery kolekcjonerskie, i nie wstawiam tu zgadniętej liczby. [[Które sety pasują do pierwszego segregatora|/guides/starting-sets]] korzysta z liczb tej osi czasu. [[Karty promo|/guides/promo-cards]] wyjaśniają, czemu lista promo stoi obok serii, nie biorąc jej numerów.",
           ],
         },
         {
@@ -551,7 +556,7 @@ export function polishArticles(): ArticleCopy[] {
           id: "one-binder",
           heading: "Jeden segregator, celowo",
           paragraphs: [
-            "Nie zaczynam od całej historii gry karcianej. [[Długi przewodnik|/guides/collecting-binders]] jest dla mnie, później, jeśli dziecko zapyta, skąd wzięły się pozostałe segregatory. Przy pierwszym siedzeniu daję jeden wybór: segregator setu na krótką listę albo [[segregator generacji 1|/collections/generation/1]] z jedną kartą każdego pierwotnego gatunku. [[Notatka o generacji 1|/guides/gen-1-checklist]] to wersja tego wyboru, którą wyjaśnię w minutę. Sto pięćdziesiąt jeden stworów, jedna karta każdego, dowolne wydanie. Odkładam własny otwarty segregator, zanim dziecko usiądzie. Dwa otwarte segregatory na jednym stole szybko stają się jednym wspólnym stosem, a ten stos nie ma zadania.",
+            "Nie zaczynam od całej historii gry karcianej. [[Długi przewodnik|/guides/collecting-binders]] jest dla mnie, później, jeśli dziecko zapyta, skąd wzięły się pozostałe segregatory. Przy pierwszym siedzeniu daję jeden wybór: segregator setu na krótką listę albo [[segregator generacji 1|/collections/generation/1]] z jedną kartą każdego pierwotnego gatunku. [[Notatka o generacji 1|/guides/gen-1-checklist]] to wersja tego wyboru, którą wyjaśnię w minutę. Sto pięćdziesiąt jeden stworów, jedna karta każdego, dowolne wydanie. [[Które sety pasują do pierwszego segregatora|/guides/starting-sets]] to dłuższa notatka o tych krótkich listach. Odkładam własny otwarty segregator, zanim dziecko usiądzie. Dwa otwarte segregatory na jednym stole szybko stają się jednym wspólnym stosem, a ten stos nie ma zadania.",
             "Dwa projekty naraz to sposób, w jaki dziecko dostaje kolana pełne stosów i żadnej skończonej strony. Robiłem tak. Drugie siedzenie jest gorsze, bo stół wygląda jak obowiązek. Jeden segregator znaczy, że następna karta ma oczywistą kieszonkę. Oczywiste jest życzliwe. Następna karta nie potrzebuje przemowy o swoim miejscu. Kieszonka już jest i to wystarcza za wyjaśnienie. Przemowa o miejscu przychodzi dopiero wtedy, gdy dziecko pyta, czemu karta nie idzie na pierwszą stronę.",
           ],
         },
@@ -594,5 +599,10 @@ export function polishArticles(): ArticleCopy[] {
       ],
     },
     spotFakesPl,
+    raritySymbolsPl,
+    holoCardsPl,
+    promoCardsPl,
+    startingSetsPl,
+    cardKindsPl,
   ];
 }

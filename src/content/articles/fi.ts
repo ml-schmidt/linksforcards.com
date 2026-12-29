@@ -1,5 +1,10 @@
 import type { ArticleCopy } from "@/lib/articles";
 import { spotFakesFi } from "./spot-fakes/fi";
+import { raritySymbolsFi } from "./rarity-symbols/fi";
+import { holoCardsFi } from "./holo-cards/fi";
+import { promoCardsFi } from "./promo-cards/fi";
+import { startingSetsFi } from "./starting-sets/fi";
+import { cardKindsFi } from "./card-kinds/fi";
 
 export function finnishArticles(): ArticleCopy[] {
   return [
@@ -63,7 +68,7 @@ export function finnishArticles(): ArticleCopy[] {
           paragraphs: [
             "Kortti, joka asuu kansiossa, saa suojan ensin. [[Korttien suojaaminen|/guides/protect-cards]] on muistiinpano suojista, yhdeksän taskun sivuista, neljän taskun sivuista ja siitä, minne minä en pane kansiota. Aloitin ruokakaupan peltirasiasta ja opin kostean hyllyn kantapään kautta. Suoja on askel, jota minä en ohita, en edes tavalliselta kortilta, jota on joka bulkkilaatikossa.",
             "[[Kerääminen lapsen kanssa|/guides/collecting-with-a-child]] on muistiinpano, jota käytän, kun lapsi istuutuu pöytään. Yksi kansio, yksi tehtävä ja lupa lopettaa. [[Valmiin kansion antaminen eteenpäin|/guides/donating-cards]] on se, mitä tapahtuu, kun kansio on valmis ja minä luovutan sen. Minä luovutan valmiin kansion, en kourallista irtokortteja. Julkinen lista kirjaa vastaanottajan ja päivämäärän.",
-            "Jos jättäisin yhden ohjeen lapulle, se kuuluisi näin. Valitse kansion tehtävä. Avaa oikea tarkistuslista. Pane suoja korttiin, joka täyttää reiän. Merkitse rivi vasta, kun kortti on taskussa. Lopeta, kun pöytä menee sekaisin, ja aloita seuraava kerta samasta reiästä. Loput näistä muistiinpanoista ovat se ohje kirjoitettuna kysymykseen, jonka minä oikeasti saan: sivun koko, bulk, ne 151, koko Pokédex, numero kortissa, säilytys, lapsi pöydän ääressä tai kansio, joka lähtee talosta. Lappu jää pöydälle seuraavaan kertaan. En aloita uutta settiä samana iltana vain siksi, että kädet ovat vielä lämpimät. Lämmin käsi on huono syy avata toinen kansio, kun ensimmäisessä on yhä reikä.",
+            "Jos jättäisin yhden ohjeen lapulle, se kuuluisi näin. Valitse kansion tehtävä. Avaa oikea tarkistuslista. Pane suoja korttiin, joka täyttää reiän. Merkitse rivi vasta, kun kortti on taskussa. Lopeta, kun pöytä menee sekaisin, ja aloita seuraava kerta samasta reiästä. Loput näistä muistiinpanoista ovat se ohje kirjoitettuna kysymykseen, jonka minä oikeasti saan: sivun koko, bulk, ne 151, koko Pokédex, numero kortissa, säilytys, lapsi pöydän ääressä tai kansio, joka lähtee talosta. Myöhemmät muistiinpanot kertovat [[harvinaisuusmerkeistä|/guides/rarity-symbols]], [[holosta ja reverse holosta|/guides/holo-cards]], [[promokorteista|/guides/promo-cards]], [[ensimmäiseen kansioon sopivista seteistä|/guides/starting-sets]] ja [[Pokémon-, Trainer- ja Energy-korteista|/guides/card-kinds]]. Lappu jää pöydälle seuraavaan kertaan. En aloita uutta settiä samana iltana vain siksi, että kädet ovat vielä lämpimät. Lämmin käsi on huono syy avata toinen kansio, kun ensimmäisessä on yhä reikä.",
           ],
         },
       ],
@@ -120,7 +125,7 @@ export function finnishArticles(): ArticleCopy[] {
           heading: "Lajittelu tyypin mukaan, kun kansio ei ole tarkistuslista",
           paragraphs: [
             "Tyyppi on symboli Pokémon-kortin oikeassa yläkulmassa. [[Korttitietokannan ohje|https://support.pokemon.com/hc/en-us/articles/360001025274-How-do-I-use-the-Trading-Card-Game-database]] kuvaa sen näin: energiaikoni Ruoholle, Tulelle, Vedelle ja muille. Lapsi, joka tahtoo jokaisen vesikortin yhdelle sivulle, lajittelee tyypin mukaan. Sitä käytän pelipinoon pöydällä. Settikansion järjestykseen sitä en käytä. Lista on numeroitu, ja yhden tyypin sivu piilottaa puuttuvan numeron.",
-            "Trainerit eivät kanna sitä tyyppi-ikonia, ja perus-Energy on oma pino. Sellaisena iltapäivänä ne kortit saavat oman kasan, sen sijaan että ne tungettaisiin olennon alle. Sukupolvi on toinen järjestys, Pokédexin väli, ja juuri sitä [[sukupolvi 1|/collections/generation/1]] jo on. Setti, numero, tyyppi ja sukupolvi ovat neljä kysymystä. Otan yhden kansiota kohti. [[Miten luen symbolin|/guides/read-a-card]] näyttää, mistä ikonin löydän ennen kuin luotan pinoon.",
+            "Trainerit eivät kanna sitä tyyppi-ikonia, ja perus-Energy on oma pino. Sellaisena iltapäivänä ne kortit saavat oman kasan, sen sijaan että ne tungettaisiin olennon alle. Sukupolvi on toinen järjestys, Pokédexin väli, ja juuri sitä [[sukupolvi 1|/collections/generation/1]] jo on. Setti, numero, tyyppi ja sukupolvi ovat neljä kysymystä. Otan yhden kansiota kohti. [[Miten luen symbolin|/guides/read-a-card]] näyttää, mistä ikonin löydän ennen kuin luotan pinoon. [[Kolme korttilajia|/guides/card-kinds]] kertoo, miksi Trainerit ja Energyt pitävät silti numeroidun taskunsa.",
           ],
         },
         {
@@ -182,7 +187,7 @@ export function finnishArticles(): ArticleCopy[] {
           paragraphs: [
             "Ylimääräiset jäävät laatikkoon, jossa on setin nimi, tai yhteen sekalaatikkoon, kun pino on pieni. Ne eivät ole roskaa. Seuraava kansio tarvitsee usein sen kortin, josta minä melkein luovuin. Pidän ne kuivina, suojassa jos kulma on jo pehmeä, enkä lattialla. Pehmeä kulma, joka saa lojua irtonaisena vielä viikon, on kulma jolle joudun myöhemmin etsimään korvaajan, joten suoja menee päälle samana iltana kun huomaan sen.",
             "Kun kansio on valmis, tarina muuttuu. [[Valmis kansio voi lähteä talosta|/guides/donating-cards]] ja mennä lapselle. Irralliset ylimääräiset eivät lähde mukaan. Ne jäävät ja täyttävät seuraavan kansion. Se jako tekee lahjasta kokonaisen ja pitää tarkistuslistan rehellisenä.",
-            "Itse laatikko saa tylsän lapun: setin nimen, tai sanan «sekalainen», jos en ole vielä jakanut sitä. Minä en merkitse laatikkoa arvauksella siitä, mistä korteista saisi rahaa. Minulla ei ole erillistä laatikkoa «hyville» korteille enkä saavia «roskille». Se jako on tapa, jolla tavalliset kortit katoavat ja reiät jäävät auki. Kerran kuussa otan sekalaatikon, teen settilajittelun uudestaan ja pienennän sitä. Tavoite on pienempi kysymyspino, ei sievempi näyte. Pienempi kysymyspino on kuukauden ainoa tavoite. Sievä pino, jota en ole tarkistanut, ei ole edistystä. Tarkistus on se hetki, jolloin kortti joko täyttää rivin tai palaa laatikkoon. Kortti, johon en luota, ei sulje riviä. [[Väärennöksen tunnistaminen|/guides/spot-fakes]] on oma muistiinpano. Bulkkilaatikossa ovat tavalliset oikeat kortit, ja niitä tahdon.",
+            "Itse laatikko saa tylsän lapun: setin nimen, tai sanan «sekalainen», jos en ole vielä jakanut sitä. Minä en merkitse laatikkoa arvauksella siitä, mistä korteista saisi rahaa. Minulla ei ole erillistä laatikkoa «hyville» korteille enkä saavia «roskille». Se jako on tapa, jolla tavalliset kortit katoavat ja reiät jäävät auki. Kerran kuussa otan sekalaatikon, teen settilajittelun uudestaan ja pienennän sitä. Tavoite on pienempi kysymyspino, ei sievempi näyte. Pienempi kysymyspino on kuukauden ainoa tavoite. Sievä pino, jota en ole tarkistanut, ei ole edistystä. Tarkistus on se hetki, jolloin kortti joko täyttää rivin tai palaa laatikkoon. Kortti, johon en luota, ei sulje riviä. [[Väärennöksen tunnistaminen|/guides/spot-fakes]] on oma muistiinpano. Bulkkilaatikossa ovat tavalliset oikeat kortit, ja niitä tahdon. Promo menee [[omalle listalleen|/guides/promo-cards]], ja kiiltävä kopio numerosta, joka on jo kansiossa, on [[holo tai reverse holo|/guides/holo-cards]], ei uusi rivi.",
           ],
         },
       ],
@@ -336,7 +341,7 @@ export function finnishArticles(): ArticleCopy[] {
           heading: "Harvinaisuusmerkit lajittelevat huonosti",
           paragraphs: [
             "Ympyrä, timantti ja tähti on kaikki painettu kortteihin, ja merkitys siirtyi, kun peliin tuli lisää harvinaisuuksia. Minä en pidä yksityistä taulukkoa siitä, mitä kukin merkki tarkoitti minäkin vuonna. Taulukko olisi lajittelua pitempi, eikä se silti kertoisi, mikä tarkistuslistan rivi on tyhjä.",
-            "Vilkaisen merkkiä vain jakaakseni pinon kahteen: «helppo panna suojaan» ja «katson kahdesti ennen kuin se menee taskuun». Se on varmuutta, ei luettelointia. [[Bulkin lajittelu|/guides/bulk-cards]] pysyy numerossa. Harvinaisuus on se, miltä sivu näyttää. Numero on se, miten kansio valmistuu. Himmeä merkki ja kiiltävä kortti voivat olla samassa setissä. Minä en anna kiillon aloittaa omaa pinoaan ennen kuin numero on luettu. Kiilto voi jäädä samaan pinoon himmeän kortin kanssa. Setti ei jakaudu ulkonäön mukaan. Ulkonäkö on sivun ilo vasta, kun numero on jo oikea.",
+            "Vilkaisen merkkiä vain jakaakseni pinon kahteen: «helppo panna suojaan» ja «katson kahdesti ennen kuin se menee taskuun». Se on varmuutta, ei luettelointia. [[Bulkin lajittelu|/guides/bulk-cards]] pysyy numerossa. Harvinaisuus on se, miltä sivu näyttää. Numero on se, miten kansio valmistuu. Himmeä merkki ja kiiltävä kortti voivat olla samassa setissä. Minä en anna kiillon aloittaa omaa pinoaan ennen kuin numero on luettu. Kiilto voi jäädä samaan pinoon himmeän kortin kanssa. Setti ei jakaudu ulkonäön mukaan. Ulkonäkö on sivun ilo vasta, kun numero on jo oikea. Kun joku kysyy, mitä ympyrä, vinoneliö ja tähti tarkoittavat, [[harvinaisuusmerkit|/guides/rarity-symbols]] on se muistiinpano. Kiilto kuvassa tai sen ympärillä on [[holo ja reverse holo|/guides/holo-cards]]. [[Pokémon, Trainer ja Energy|/guides/card-kinds]] on se, miten erotan kolme korttilajia ennen kuin luotan pinoon.",
           ],
         },
         {
@@ -508,7 +513,7 @@ export function finnishArticles(): ArticleCopy[] {
           heading: "Mistä pyydän ihmisiä aloittamaan katsomisen",
           paragraphs: [
             "[[Base-sarja|/collections/series/base]] on julkaistun listan alku. [[Base|/collections/set/base1]] itse on 9. tammikuuta 1999, 102 korttia. [[Sukupolven 1 tarkistuslista|/guides/gen-1-checklist]] selittää, miksi ne 102 korttia eivät ole sama asia kuin alkuperäiset 151 lajia. Lähetän ihmiset molemmille sivuille tahallani. Sekaannus on tavallinen, ja korjaus on vain ne kaksi lukua rinnakkain. 102 ja 151 saavat jäädä kahdeksi luvuksi lapulle, jos huomaan alkavani sanoa niitä kuin ne olisivat sama asia. Eivät ole. Lappu on halvempi kuin väärin lajiteltu kansio. Pidän lapun setin sivun vieressä, kunnes en enää sekoita lukuja keskenään. Sitten lappu saa mennä. Ennen sitä kaksi lukua pysyvät kahdessa paikassa.",
-            "Listan toinen pää liikkuu, kun aineisto liikkuu. [[Mega Evolution|/collections/set/me1]] on nykyisessä aineistossa omana sarjanaan. Linkitän sen, jotta aikajanalla on tuore ovi, en siksi että uusi setti olisi tärkeämpi kuin vanha tavallinen kortti. [[Kokoelmat|/collections]] on sama lista palkeilla. Tämä muistiinpano on lista päivämäärineen. [[Mega Evolution—Delta Reign|/collections/set/delta-reign]] ei ole vielä sillä listalla. Kirjoitin sivun kansiolle ennen kuin keräilijänumerot ovat olemassa, enkä lisää tähän arvattua lukua.",
+            "Listan toinen pää liikkuu, kun aineisto liikkuu. [[Mega Evolution|/collections/set/me1]] on nykyisessä aineistossa omana sarjanaan. Linkitän sen, jotta aikajanalla on tuore ovi, en siksi että uusi setti olisi tärkeämpi kuin vanha tavallinen kortti. [[Kokoelmat|/collections]] on sama lista palkeilla. Tämä muistiinpano on lista päivämäärineen. [[Mega Evolution—Delta Reign|/collections/set/delta-reign]] ei ole vielä sillä listalla. Kirjoitin sivun kansiolle ennen kuin keräilijänumerot ovat olemassa, enkä lisää tähän arvattua lukua. [[Mitkä setit sopivat ensimmäiseen kansioon|/guides/starting-sets]] käyttää tämän aikajanan lukuja. [[Promokortit|/guides/promo-cards]] kertoo, miksi promolista on sarjan vieressä ottamatta sen numeroita.",
           ],
         },
         {
@@ -543,7 +548,7 @@ export function finnishArticles(): ArticleCopy[] {
           id: "one-binder",
           heading: "Yksi kansio, tahallaan",
           paragraphs: [
-            "Minä en aloita koko korttipelin historialla. [[Pitkä opas|/guides/collecting-binders]] on minua varten myöhemmin, jos lapsi kysyy mistä muut kansiot tulivat. Ensimmäisellä kerralla tarjoan yhden valinnan: settikansio yhdelle lyhyelle listalle, tai [[sukupolven 1 kansio|/collections/generation/1]], jossa on yksi kortti jokaisesta alkuperäisestä lajista. [[Sukupolven 1 muistiinpano|/guides/gen-1-checklist]] on se versio valinnasta, jonka voin selittää minuutissa. Sataviisikymmentäyksi olentoa, yksi kortti kutakin, mikä tahansa painos. Panen oman avoimen kansioni syrjään ennen kuin lapsi istuutuu. Kaksi avointa kansiota samalla pöydällä muuttuu nopeasti yhdeksi yhteiseksi kasaksi, eikä sillä kasalla ole tehtävää.",
+            "Minä en aloita koko korttipelin historialla. [[Pitkä opas|/guides/collecting-binders]] on minua varten myöhemmin, jos lapsi kysyy mistä muut kansiot tulivat. Ensimmäisellä kerralla tarjoan yhden valinnan: settikansio yhdelle lyhyelle listalle, tai [[sukupolven 1 kansio|/collections/generation/1]], jossa on yksi kortti jokaisesta alkuperäisestä lajista. [[Sukupolven 1 muistiinpano|/guides/gen-1-checklist]] on se versio valinnasta, jonka voin selittää minuutissa. Sataviisikymmentäyksi olentoa, yksi kortti kutakin, mikä tahansa painos. [[Mitkä setit sopivat ensimmäiseen kansioon|/guides/starting-sets]] on pidempi muistiinpano noista lyhyistä listoista. Panen oman avoimen kansioni syrjään ennen kuin lapsi istuutuu. Kaksi avointa kansiota samalla pöydällä muuttuu nopeasti yhdeksi yhteiseksi kasaksi, eikä sillä kasalla ole tehtävää.",
             "Kaksi hanketta yhtä aikaa on tapa, jolla lapsi saa syliinsä pinoja eikä yhtään valmista sivua. Olen tehnyt sen. Toinen kerta on huonompi, koska pöytä näyttää askareelta. Yksi kansio tarkoittaa, että seuraavalla kortilla on ilmeinen tasku. Ilmeinen on ystävällistä. Seuraava kortti ei tarvitse puhetta paikastaan. Tasku on jo olemassa, ja se riittää selitykseksi. Puhe paikasta tulee vasta, jos lapsi kysyy miksi kortti ei mene etusivulle.",
           ],
         },
@@ -585,5 +590,10 @@ export function finnishArticles(): ArticleCopy[] {
       ],
     },
     spotFakesFi,
+    raritySymbolsFi,
+    holoCardsFi,
+    promoCardsFi,
+    startingSetsFi,
+    cardKindsFi,
   ];
 }

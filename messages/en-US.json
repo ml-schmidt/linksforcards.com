@@ -292,7 +292,7 @@
   },
   "guides": {
     "kicker": "From the binder",
-    "indexIntro": "One long note on how I collect, and ten shorter notes that each answer one question.",
+    "indexIntro": "One long note on how I collect, and fifteen shorter notes that each answer one question.",
     "updated": "Updated {date}",
     "toc": "On this page",
     "pillarLabel": "Start here",
@@ -506,6 +506,11 @@
     "gen1": "[[The Gen 1 checklist|/guides/gen-1-checklist]] is the original 151 species, which is not the same list as one set.",
     "set151": "Looking for the 2023 set called [[151|/collections/set/sv3pt5]]? That is a different list from the original 151 species.",
     "sv3pt5": "This page is the 2023 set called 151. The original 151 species are [[the Gen 1 checklist|/guides/gen-1-checklist]].",
-    "homeGive": "When a binder is full, it leaves. [[Giving a binder away|/guides/donating-cards]] is that part of the project."
+    "homeGive": "When a binder is full, it leaves. [[Giving a binder away|/guides/donating-cards]] is that part of the project.",
+    "rarity": "[[What Pokémon card rarity symbols mean|/guides/rarity-symbols]] is the circle, the diamond, and the star, after the collector number is read.",
+    "holo": "[[Holo, reverse holo, and a plain Pokémon card|/guides/holo-cards]] is how I tell foil on the picture from foil on the rest of the card.",
+    "promo": "[[What a promo Pokémon card is|/guides/promo-cards]] is why this list sits beside a set without joining its numbers.",
+    "starting": "[[Which Pokémon sets suit a child starting a binder|/guides/starting-sets]] is how I pick a short list when a child is starting.",
+    "kinds": "[[Pokémon, Trainer, and Energy cards|/guides/card-kinds]] is how I tell the three kinds apart before a card reaches its pocket."
   }
 }

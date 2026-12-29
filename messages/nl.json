@@ -292,7 +292,7 @@
   },
   "guides": {
     "kicker": "Uit de binder",
-    "indexIntro": "Eén lange notitie over hoe ik verzamel, en tien kortere notities die elk één vraag beantwoorden.",
+    "indexIntro": "Eén lange notitie over hoe ik verzamel, en vijftien kortere notities die elk één vraag beantwoorden.",
     "updated": "Bijgewerkt op {date}",
     "toc": "Op deze pagina",
     "pillarLabel": "Begin hier",
@@ -506,6 +506,11 @@
     "gen1": "[[De gen-1-checklist|/guides/gen-1-checklist]] zijn de oorspronkelijke 151 soorten, en dat is niet dezelfde lijst als één set.",
     "set151": "Zoek je de set uit 2023 die [[151|/collections/set/sv3pt5]] heet? Dat is een andere lijst dan de oorspronkelijke 151 soorten.",
     "sv3pt5": "Deze pagina is de set uit 2023 die 151 heet. De oorspronkelijke 151 soorten staan in [[de gen-1-checklist|/guides/gen-1-checklist]].",
-    "homeGive": "Als een binder vol is, gaat hij weg. [[Een binder weggeven|/guides/donating-cards]] is dat deel van het project."
+    "homeGive": "Als een binder vol is, gaat hij weg. [[Een binder weggeven|/guides/donating-cards]] is dat deel van het project.",
+    "rarity": "[[Wat de zeldzaamheidstekens op Pokémon-kaarten betekenen|/guides/rarity-symbols]] gaat over de cirkel, de ruit en de ster, nadat het verzamelnummer is gelezen.",
+    "holo": "[[Holo, reverse holo en een gewone Pokémon-kaart|/guides/holo-cards]] is hoe ik folie op het plaatje onderscheid van folie op de rest van de kaart.",
+    "promo": "[[Wat een promo-Pokémon-kaart is|/guides/promo-cards]] legt uit waarom deze lijst naast een set staat zonder de nummers ervan over te nemen.",
+    "starting": "[[Welke Pokémon-sets passen bij een kind dat een binder begint|/guides/starting-sets]] is hoe ik een korte lijst kies wanneer een kind begint.",
+    "kinds": "[[Pokémon-, Trainer- en Energiekaarten|/guides/card-kinds]] is hoe ik de drie soorten uit elkaar houd voordat een kaart in het vak komt."
   }
 }

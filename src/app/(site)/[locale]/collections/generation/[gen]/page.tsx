@@ -155,7 +155,7 @@ export default async function GenerationPage({ params }: { params: Promise<{ loc
         heading={m.guideNotes.heading}
         notes={
           generation.id === 1
-            ? [m.guideNotes.pokedex, m.guideNotes.gen1, m.guideNotes.set151]
+            ? [m.guideNotes.pokedex, m.guideNotes.gen1, m.guideNotes.set151, m.guideNotes.starting]
             : [m.guideNotes.pokedex]
         }
       />

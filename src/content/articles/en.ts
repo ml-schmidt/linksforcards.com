@@ -1,5 +1,10 @@
 import type { ArticleCopy } from "@/lib/articles";
 import { spotFakesEn } from "./spot-fakes/en";
+import { raritySymbolsEn } from "./rarity-symbols/en";
+import { holoCardsEn } from "./holo-cards/en";
+import { promoCardsEn } from "./promo-cards/en";
+import { startingSetsEn } from "./starting-sets/en";
+import { cardKindsEn } from "./card-kinds/en";
 
 function spellUK(text: string): string {
   return text
@@ -108,7 +113,7 @@ const us: ArticleCopy[] = [
         paragraphs: [
           "A card that lives in a binder gets a sleeve first. [[Protecting cards|/guides/protect-cards]] is the note on sleeves, nine-pocket pages, four-pocket pages, and where I do not store a binder. I started with a grocery-store tin and learned the damp shelf the hard way. The sleeve is the part I do not skip, even for a common that exists in every bulk box.",
           "[[Collecting with a child|/guides/collecting-with-a-child]] is the note I use when a kid sits down at the table. One binder, one job, and permission to stop. [[Donating a finished binder|/guides/donating-cards]] is what happens when a binder is complete and I hand it on. I hand over a finished binder, not a handful of loose extras. The public list records the recipient and the date.",
-          "If I had to leave one instruction on a slip of paper, it would be this. Pick the binder's job. Open the matching checklist. Sleeve the card that fills a hole. Mark the line only after the card is in the pocket. Stop when the table gets messy, and start the next sitting at the same hole. The rest of these notes are that instruction, written out for the question I actually get asked: page size, bulk, the 151, the full Pokédex, the number on the card, storage, a child at the table, or a binder that leaves the house.",
+          "If I had to leave one instruction on a slip of paper, it would be this. Pick the binder's job. Open the matching checklist. Sleeve the card that fills a hole. Mark the line only after the card is in the pocket. Stop when the table gets messy, and start the next sitting at the same hole. The rest of these notes are that instruction, written out for the question I actually get asked: page size, bulk, the 151, the full Pokédex, the number on the card, storage, a child at the table, or a binder that leaves the house. Later notes cover [[rarity symbols|/guides/rarity-symbols]], [[holo and reverse holo|/guides/holo-cards]], [[promo cards|/guides/promo-cards]], [[sets that suit a first binder|/guides/starting-sets]], and [[Pokémon, Trainer, and Energy cards|/guides/card-kinds]].",
         ],
       },
     ],
@@ -165,7 +170,7 @@ const us: ArticleCopy[] = [
         heading: "Sorting by type, when the binder is not a checklist",
         paragraphs: [
           "Type is the symbol in the top-right corner of a Pokémon card. [[Pokémon's card database help|https://support.pokemon.com/hc/en-us/articles/360001025274-How-do-I-use-the-Trading-Card-Game-database]] describes it that way: the energy icon for Grass, Fire, Water, and the rest. A child who wants every water card on one page is sorting by type. I use that for a play pile on the table. I do not use it to order a set binder. The set list is numbered, and a page of one type hides the missing number.",
-          "Trainers do not carry that Pokémon type icon, and basic Energy is its own stack. On a type-sorting afternoon those cards get their own piles instead of being forced under a creature. Generation is the other order, a Pokédex range, which is what [[Generation 1|/collections/generation/1]] already is. Set, number, type, and generation are four different questions. I pick one question per binder. [[How I read the symbol|/guides/read-a-card]] is how I find the icon before I trust the pile.",
+          "Trainers do not carry that Pokémon type icon, and basic Energy is its own stack. On a type-sorting afternoon those cards get their own piles instead of being forced under a creature. Generation is the other order, a Pokédex range, which is what [[Generation 1|/collections/generation/1]] already is. Set, number, type, and generation are four different questions. I pick one question per binder. [[How I read the symbol|/guides/read-a-card]] is how I find the icon before I trust the pile. [[The three kinds of card|/guides/card-kinds]] is the note on why Trainers and Energy still keep their numbered pockets.",
         ],
       },
       {
@@ -227,7 +232,7 @@ const us: ArticleCopy[] = [
         paragraphs: [
           "Extras stay in a box labeled with the set, or in one mixed box when the stack is small. They are not trash. The next binder often needs the card I almost gave up on. I keep them dry, in a sleeve if the corner is already soft, and off the floor.",
           "When a binder is finished, the story changes. [[A finished binder can leave|/guides/donating-cards]] for a child. Loose extras do not leave with it. They stay and fill the next one. That split keeps the gift complete and keeps the checklist honest.",
-          "The box itself gets a boring label: the set name, or 'mixed' if I have not split it yet. I do not label a box with a guess about what the cards might sell for. I do not own a separate box for 'good' cards and a bin for 'junk.' That split is how commons disappear and holes stay open. Once a month I take the mixed box, run the set sort again, and shrink it. The goal is a smaller question stack, not a prettier display. A card I would not trust does not fill a line. [[Spotting a fake|/guides/spot-fakes]] is a separate note. The bulk box is where the ordinary real cards are, and those are the ones I want.",
+          "The box itself gets a boring label: the set name, or 'mixed' if I have not split it yet. I do not label a box with a guess about what the cards might sell for. I do not own a separate box for 'good' cards and a bin for 'junk.' That split is how commons disappear and holes stay open. Once a month I take the mixed box, run the set sort again, and shrink it. The goal is a smaller question stack, not a prettier display. A card I would not trust does not fill a line. [[Spotting a fake|/guides/spot-fakes]] is a separate note. The bulk box is where the ordinary real cards are, and those are the ones I want. A promo goes on [[its own list|/guides/promo-cards]], and a shiny copy of a number I already filed is [[a holo or a reverse holo|/guides/holo-cards]], not a new line.",
         ],
       },
     ],
@@ -381,7 +386,7 @@ const us: ArticleCopy[] = [
         heading: "Rarity marks are a weak sort",
         paragraphs: [
           "A circle, a diamond, and a star have all been printed on cards, and the meaning shifted as the game added rarities. I do not keep a private chart of what each mark meant in each year. The chart would be longer than the sorting, and it would still not tell me which checklist line is empty.",
-          "I glance at the mark only to separate a stack into 'easy to sleeve' and 'I will look twice before it goes in a pocket.' That is comfort, not cataloging. [[Sorting bulk|/guides/bulk-cards]] stays with the number. Rarity is how a page looks. The number is how a binder gets finished.",
+          "I glance at the mark only to separate a stack into 'easy to sleeve' and 'I will look twice before it goes in a pocket.' That is comfort, not cataloging. [[Sorting bulk|/guides/bulk-cards]] stays with the number. Rarity is how a page looks. The number is how a binder gets finished. When someone asks what the circle, the diamond, and the star actually mean, [[the rarity symbols|/guides/rarity-symbols]] is the note. A shine on the picture or around it is [[holo and reverse holo|/guides/holo-cards]]. [[Pokémon, Trainer, and Energy|/guides/card-kinds]] is how I tell the three kinds of card apart before I trust a pile.",
         ],
       },
       {
@@ -553,7 +558,7 @@ const us: ArticleCopy[] = [
         heading: "Where I tell people to start looking",
         paragraphs: [
           "The [[Base series|/collections/series/base]] is the start of the published list. [[Base|/collections/set/base1]] itself is 9 January 1999, 102 cards. [[The Gen 1 checklist|/guides/gen-1-checklist]] explains why those 102 cards are not the same thing as the original 151 species. I send people to both pages on purpose. The confusion is common and the fix is just the two counts, side by side.",
-          "The other end of the list moves when the data moves. [[Mega Evolution|/collections/set/me1]] is in the current data as its own series. I link it so the timeline has a recent door, not because a new set is more important than an old common. [[Mega Evolution—Delta Reign|/collections/set/delta-reign]] is not in that list yet. I wrote a page for the binder before the collector numbers exist, and I am not inserting a guessed count here. The [[collections hub|/collections]] is the same list with the progress bars. This note is the list with the dates.",
+          "The other end of the list moves when the data moves. [[Mega Evolution|/collections/set/me1]] is in the current data as its own series. I link it so the timeline has a recent door, not because a new set is more important than an old common. [[Mega Evolution—Delta Reign|/collections/set/delta-reign]] is not in that list yet. I wrote a page for the binder before the collector numbers exist, and I am not inserting a guessed count here. The [[collections hub|/collections]] is the same list with the progress bars. This note is the list with the dates. [[Which sets suit a first binder|/guides/starting-sets]] uses the counts on this timeline. [[Promo cards|/guides/promo-cards]] explains why a promo list sits beside a series without joining its numbers.",
         ],
       },
       {
@@ -588,7 +593,7 @@ const us: ArticleCopy[] = [
         id: "one-binder",
         heading: "One binder, on purpose",
         paragraphs: [
-          "I do not open with the whole history of the card game. [[The long guide|/guides/collecting-binders]] is for me, later, if the child asks where the other binders came from. At the first sitting I offer one choice: a set binder for one short list, or [[the generation 1 binder|/collections/generation/1]] with one card of each original species. [[The Gen 1 note|/guides/gen-1-checklist]] is the version of that choice I can explain in a minute. One hundred fifty-one creatures, one card each, any printing.",
+          "I do not open with the whole history of the card game. [[The long guide|/guides/collecting-binders]] is for me, later, if the child asks where the other binders came from. At the first sitting I offer one choice: a set binder for one short list, or [[the generation 1 binder|/collections/generation/1]] with one card of each original species. [[The Gen 1 note|/guides/gen-1-checklist]] is the version of that choice I can explain in a minute. One hundred fifty-one creatures, one card each, any printing. [[Which sets suit a first binder|/guides/starting-sets]] is the longer note on those short lists.",
           "Two projects at once is how a child gets a lap full of stacks and no finished page. I have done that. The second sitting is worse, because the table looks like a chore. One binder means the next card has an obvious pocket. Obvious is kind.",
         ],
       },
@@ -630,6 +635,11 @@ const us: ArticleCopy[] = [
     ],
   },
   spotFakesEn,
+  raritySymbolsEn,
+  holoCardsEn,
+  promoCardsEn,
+  startingSetsEn,
+  cardKindsEn,
 ];
 
 export function englishArticles(kind: "us" | "uk"): ArticleCopy[] {

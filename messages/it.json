@@ -292,7 +292,7 @@
   },
   "guides": {
     "kicker": "Dal raccoglitore",
-    "indexIntro": "Una nota lunga su come colleziono, e dieci note più brevi che rispondono ciascuna a una domanda.",
+    "indexIntro": "Una nota lunga su come colleziono, e quindici note più brevi che rispondono ciascuna a una domanda.",
     "updated": "Aggiornato il {date}",
     "toc": "In questa pagina",
     "pillarLabel": "Inizia qui",
@@ -506,6 +506,11 @@
     "gen1": "[[La lista generazione 1|/guides/gen-1-checklist]] sono le 151 specie originali, e non è la stessa lista di un solo set.",
     "set151": "Cerchi il set del 2023 chiamato [[151|/collections/set/sv3pt5]]? È un'altra lista rispetto alle 151 specie originali.",
     "sv3pt5": "Questa pagina è il set del 2023 chiamato 151. Le 151 specie originali sono [[la lista generazione 1|/guides/gen-1-checklist]].",
-    "homeGive": "Quando un raccoglitore è pieno, parte. [[Dare via un raccoglitore|/guides/donating-cards]] è questa parte del progetto."
+    "homeGive": "Quando un raccoglitore è pieno, parte. [[Dare via un raccoglitore|/guides/donating-cards]] è questa parte del progetto.",
+    "rarity": "[[Che cosa significano i simboli di rarità delle carte Pokémon|/guides/rarity-symbols]] parla del cerchio, del rombo e della stella, dopo aver letto il numero di collezione.",
+    "holo": "[[Holo, reverse holo e una carta Pokémon semplice|/guides/holo-cards]] è il modo in cui distinguo il foil sull'immagine dal foil sul resto della carta.",
+    "promo": "[[Che cos'è una carta promo Pokémon|/guides/promo-cards]] spiega perché questa lista sta accanto a un set senza prenderne i numeri.",
+    "starting": "[[Quali set Pokémon vanno bene per un bambino che inizia un raccoglitore|/guides/starting-sets]] è il modo in cui scelgo una lista corta quando un bambino inizia.",
+    "kinds": "[[Carte Pokémon, Allenatore ed Energia|/guides/card-kinds]] è il modo in cui distinguo i tre tipi prima che una carta arrivi nella sua tasca."
   }
 }

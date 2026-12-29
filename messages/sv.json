@@ -292,7 +292,7 @@
   },
   "guides": {
     "kicker": "Ur pärmen",
-    "indexIntro": "En lång anteckning om hur jag samlar, och tio kortare anteckningar som var och en svarar på en fråga.",
+    "indexIntro": "En lång anteckning om hur jag samlar, och femton kortare anteckningar som var och en svarar på en fråga.",
     "updated": "Uppdaterad {date}",
     "toc": "På den här sidan",
     "pillarLabel": "Börja här",
@@ -506,6 +506,11 @@
     "gen1": "[[Gen 1-checklistan|/guides/gen-1-checklist]] är de ursprungliga 151 arterna, och det är inte samma lista som ett enda set.",
     "set151": "Söker du 2023 års set som heter [[151|/collections/set/sv3pt5]]? Det är en annan lista än de ursprungliga 151 arterna.",
     "sv3pt5": "Den här sidan är 2023 års set som heter 151. De ursprungliga 151 arterna är [[gen 1-checklistan|/guides/gen-1-checklist]].",
-    "homeGive": "När en pärm är full lämnar den. [[Att ge en pärm vidare|/guides/donating-cards]] är den delen av projektet."
+    "homeGive": "När en pärm är full lämnar den. [[Att ge en pärm vidare|/guides/donating-cards]] är den delen av projektet.",
+    "rarity": "[[Vad sällsynthetstecknen på Pokémon-kort betyder|/guides/rarity-symbols]] handlar om cirkeln, romben och stjärnan, efter att samlarnumret är läst.",
+    "holo": "[[Holo, reverse holo och ett vanligt Pokémon-kort|/guides/holo-cards]] är hur jag skiljer folie på bilden från folie på resten av kortet.",
+    "promo": "[[Vad ett promo-Pokémon-kort är|/guides/promo-cards]] förklarar varför den här listan står bredvid ett set utan att ta dess nummer.",
+    "starting": "[[Vilka Pokémon-set som passar ett barn som börjar en pärm|/guides/starting-sets]] är hur jag väljer en kort lista när ett barn börjar.",
+    "kinds": "[[Pokémon-, Tränar- och Energikort|/guides/card-kinds]] är hur jag skiljer de tre slagen åt innan ett kort når sitt fack."
   }
 }

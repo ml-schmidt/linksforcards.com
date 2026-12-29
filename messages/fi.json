@@ -292,7 +292,7 @@
   },
   "guides": {
     "kicker": "Kansiosta",
-    "indexIntro": "Yksi pitkä muistiinpano siitä, miten kerään, ja kymmenen lyhyempää muistiinpanoa, jotka vastaavat kukin yhteen kysymykseen.",
+    "indexIntro": "Yksi pitkä muistiinpano siitä, miten kerään, ja viisitoista lyhyempää muistiinpanoa, jotka vastaavat kukin yhteen kysymykseen.",
     "updated": "Päivitetty {date}",
     "toc": "Tällä sivulla",
     "pillarLabel": "Aloita tästä",
@@ -506,6 +506,11 @@
     "gen1": "[[Sukupolven 1 tarkistuslista|/guides/gen-1-checklist]] on alkuperäiset 151 lajia, eikä se ole sama lista kuin yksi setti.",
     "set151": "Etsitkö vuoden 2023 settiä nimeltä [[151|/collections/set/sv3pt5]]? Se on eri lista kuin alkuperäiset 151 lajia.",
     "sv3pt5": "Tämä sivu on vuoden 2023 setti nimeltä 151. Alkuperäiset 151 lajia ovat [[sukupolven 1 tarkistuslista|/guides/gen-1-checklist]].",
-    "homeGive": "Kun kansio on täysi, se lähtee. [[Kansion antaminen eteenpäin|/guides/donating-cards]] on se osa projektia."
+    "homeGive": "Kun kansio on täysi, se lähtee. [[Kansion antaminen eteenpäin|/guides/donating-cards]] on se osa projektia.",
+    "rarity": "[[Mitä Pokémon-korttien harvinaisuusmerkit tarkoittavat|/guides/rarity-symbols]] kertoo ympyrästä, vinoneliöstä ja tähdestä, kun keräilynumero on luettu.",
+    "holo": "[[Holo, reverse holo ja tavallinen Pokémon-kortti|/guides/holo-cards]] on tapa, jolla erotan kuvan folion kortin muun osan foliosta.",
+    "promo": "[[Mikä promo-Pokémon-kortti on|/guides/promo-cards]] kertoo, miksi tämä lista on setin vieressä ottamatta sen numeroita.",
+    "starting": "[[Mitkä Pokémon-setit sopivat lapselle, joka aloittaa kansion|/guides/starting-sets]] on tapa, jolla valitsen lyhyen listan, kun lapsi aloittaa.",
+    "kinds": "[[Pokémon-, Trainer- ja Energy-kortit|/guides/card-kinds]] on tapa, jolla erotan kolme lajia ennen kuin kortti päätyy taskuun."
   }
 }

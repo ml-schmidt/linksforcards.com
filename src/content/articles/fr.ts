@@ -1,5 +1,10 @@
 import type { ArticleCopy } from "@/lib/articles";
 import { spotFakesFr } from "./spot-fakes/fr";
+import { raritySymbolsFr } from "./rarity-symbols/fr";
+import { holoCardsFr } from "./holo-cards/fr";
+import { promoCardsFr } from "./promo-cards/fr";
+import { startingSetsFr } from "./starting-sets/fr";
+import { cardKindsFr } from "./card-kinds/fr";
 
 export function frenchArticles(): ArticleCopy[] {
   return [
@@ -63,7 +68,7 @@ export function frenchArticles(): ArticleCopy[] {
           paragraphs: [
             "Une carte qui vit dans un classeur reçoit un protège-cartes d'abord. [[Protéger les cartes|/guides/protect-cards]] parle des protège-cartes, des pages à neuf pochettes, des pages à quatre, et des endroits où je ne laisse pas un classeur. J'ai commencé avec une boîte en fer du supermarché. L'étagère humide m'a donné la leçon. Le protège-cartes est l'étape que je ne saute pas, même pour une commune qui traîne dans chaque boîte de vrac.",
             "[[Collectionner avec un enfant|/guides/collecting-with-a-child]] est la note que j'ouvre quand un enfant s'assoit à la table. Un classeur, un travail, et le droit d'arrêter. [[Donner un classeur fini|/guides/donating-cards]] décrit ce qui se passe quand un classeur est complet et que je le remets. Je remets un classeur fini, pas une poignée de cartes en trop. La liste publique note le destinataire et la date. Un projet à moitié fait reste ici.",
-            "S'il fallait laisser une consigne sur un papier, ce serait celle-ci. Choisir le travail du classeur. Ouvrir la liste qui correspond. Glisser un protège-cartes sur la carte qui ferme un trou. Cocher la ligne seulement une fois la carte dans la pochette. S'arrêter quand la table devient un fouillis, et reprendre la fois suivante au même trou. Le reste de ces notes développe cette consigne pour la question qu'on me pose : la taille des pages, le vrac, les 151, le Pokédex au complet, le numéro imprimé sur la carte, le rangement, un enfant à table, ou un classeur qui quitte la maison.",
+            "S'il fallait laisser une consigne sur un papier, ce serait celle-ci. Choisir le travail du classeur. Ouvrir la liste qui correspond. Glisser un protège-cartes sur la carte qui ferme un trou. Cocher la ligne seulement une fois la carte dans la pochette. S'arrêter quand la table devient un fouillis, et reprendre la fois suivante au même trou. Le reste de ces notes développe cette consigne pour la question qu'on me pose : la taille des pages, le vrac, les 151, le Pokédex au complet, le numéro imprimé sur la carte, le rangement, un enfant à table, ou un classeur qui quitte la maison. Les notes suivantes parlent des [[symboles de rareté|/guides/rarity-symbols]], de l'[[holo et du reverse holo|/guides/holo-cards]], des [[cartes promo|/guides/promo-cards]], des [[séries pour un premier classeur|/guides/starting-sets]] et des [[cartes Pokémon, Dresseur et Énergie|/guides/card-kinds]].",
           ],
         },
       ],
@@ -120,7 +125,7 @@ export function frenchArticles(): ArticleCopy[] {
           heading: "Trier par type, quand le classeur n'est pas une liste",
           paragraphs: [
             "Le type est le symbole en haut à droite d'une carte Pokémon. [[L'aide de la base de cartes|https://support.pokemon.com/hc/en-us/articles/360001025274-How-do-I-use-the-Trading-Card-Game-database]] le décrit ainsi : l'icône d'énergie pour Plante, Feu, Eau et le reste. Un enfant qui veut toutes les cartes Eau sur une page trie par type. Je m'en sers pour une pile de jeu sur la table. Je ne m'en sers pas pour ordonner un classeur de série. La liste est numérotée, et une page d'un seul type cache le numéro manquant.",
-            "Les Dresseurs ne portent pas cette icône de type, et l'Énergie de base reste une pile à part. Cet après-midi-là, ces cartes ont leur tas, au lieu d'être forcées sous une créature. La génération est l'autre ordre, une tranche du Pokédex, et c'est déjà ce qu'est la [[génération 1|/collections/generation/1]]. Série, numéro, type et génération sont quatre questions. J'en prends une par classeur. [[Comment je lis le symbole|/guides/read-a-card]] montre où il se trouve avant que je fasse confiance au tas.",
+            "Les Dresseurs ne portent pas cette icône de type, et l'Énergie de base reste une pile à part. Cet après-midi-là, ces cartes ont leur tas, au lieu d'être forcées sous une créature. La génération est l'autre ordre, une tranche du Pokédex, et c'est déjà ce qu'est la [[génération 1|/collections/generation/1]]. Série, numéro, type et génération sont quatre questions. J'en prends une par classeur. [[Comment je lis le symbole|/guides/read-a-card]] montre où il se trouve avant que je fasse confiance au tas. [[Les trois sortes de cartes|/guides/card-kinds]] dit pourquoi les Dresseurs et les Énergies gardent quand même leur poche numérotée.",
           ],
         },
         {
@@ -182,7 +187,7 @@ export function frenchArticles(): ArticleCopy[] {
           paragraphs: [
             "Les cartes en trop restent dans une boîte étiquetée au nom de la série, ou dans une seule boîte mélangée quand la pile est petite. Ce n'est pas une poubelle. Le classeur suivant a souvent besoin de la carte que j'étais prêt à laisser partir. Je les garde au sec, dans un protège-cartes si le coin est déjà mou, et loin du sol.",
             "Quand un classeur est fini, l'histoire change. [[Un classeur fini peut partir|/guides/donating-cards]] vers un enfant. Les cartes en trop, elles, ne partent pas avec lui. Elles restent et ferment le classeur d'après. Cette séparation garde le cadeau complet et garde la liste honnête. Une poignée de doubles à côté d'un classeur fini ressemble à de la générosité et arrive comme un travail à finir.",
-            "La boîte elle-même reçoit une étiquette ennuyeuse : le nom de la série, ou « mélange » si je ne l'ai pas encore séparée. Je n'étiquette pas une boîte avec une supposition sur ce que les cartes pourraient rapporter à la vente. Je n'ai pas une boîte pour les « bonnes » cartes et un bac pour le « rebut ». Cette coupure fait disparaître les communes et laisse les trous ouverts. Une fois par mois, je reprends la boîte mélangée, je refais le tri par série, et je la réduis. Le but est une pile de questions plus petite, pas une vitrine plus jolie. Une carte à laquelle je ne fais pas confiance ne ferme pas une ligne. [[Repérer une contrefaçon|/guides/spot-fakes]] est une note à part. La boîte de vrac est l'endroit des cartes ordinaires et vraies, et ce sont celles-là que je veux.",
+            "La boîte elle-même reçoit une étiquette ennuyeuse : le nom de la série, ou « mélange » si je ne l'ai pas encore séparée. Je n'étiquette pas une boîte avec une supposition sur ce que les cartes pourraient rapporter à la vente. Je n'ai pas une boîte pour les « bonnes » cartes et un bac pour le « rebut ». Cette coupure fait disparaître les communes et laisse les trous ouverts. Une fois par mois, je reprends la boîte mélangée, je refais le tri par série, et je la réduis. Le but est une pile de questions plus petite, pas une vitrine plus jolie. Une carte à laquelle je ne fais pas confiance ne ferme pas une ligne. [[Repérer une contrefaçon|/guides/spot-fakes]] est une note à part. La boîte de vrac est l'endroit des cartes ordinaires et vraies, et ce sont celles-là que je veux. Une promo va sur [[sa propre liste|/guides/promo-cards]], et une copie brillante d'un numéro déjà rangé est [[un holo ou un reverse holo|/guides/holo-cards]], pas une nouvelle ligne.",
           ],
         },
       ],
@@ -336,7 +341,7 @@ export function frenchArticles(): ArticleCopy[] {
           heading: "Les marques de rareté trient mal",
           paragraphs: [
             "Un cercle, un losange et une étoile ont tous été imprimés sur des cartes, et le sens a bougé à mesure que le jeu ajoutait des raretés. Je ne tiens pas un tableau privé de ce que chaque marque voulait dire chaque année. Le tableau serait plus long que le tri, et il ne me dirait toujours pas quelle ligne de liste est vide. Je laisse ce travail à ceux qui écrivent l'histoire des symboles.",
-            "Je jette un œil à la marque seulement pour séparer une pile en « facile à protéger » et « je regarderai deux fois avant de la mettre dans une pochette ». C'est un confort, pas un catalogage. [[Trier le vrac|/guides/bulk-cards]] reste avec le numéro. La rareté est l'allure d'une page. Le numéro est la façon dont un classeur se termine. Une étoile ne ferme pas une ligne à elle seule.",
+            "Je jette un œil à la marque seulement pour séparer une pile en « facile à protéger » et « je regarderai deux fois avant de la mettre dans une pochette ». C'est un confort, pas un catalogage. [[Trier le vrac|/guides/bulk-cards]] reste avec le numéro. La rareté est l'allure d'une page. Le numéro est la façon dont un classeur se termine. Une étoile ne ferme pas une ligne à elle seule. Quand on me demande ce que veulent dire le cercle, le losange et l'étoile, [[les symboles de rareté|/guides/rarity-symbols]] est la note. Un brillant sur l'image ou autour est [[holo et reverse holo|/guides/holo-cards]]. [[Pokémon, Dresseur et Énergie|/guides/card-kinds]] est la façon dont je distingue les trois sortes de cartes avant de faire confiance à une pile.",
           ],
         },
         {
@@ -508,7 +513,7 @@ export function frenchArticles(): ArticleCopy[] {
           heading: "Par où je dis aux gens de commencer à regarder",
           paragraphs: [
             "Le [[bloc de Base|/collections/series/base]] est le début de la liste publiée. [[Base|/collections/set/base1]] elle-même, c'est le 9 janvier 1999, 102 cartes. [[La liste de la génération 1|/guides/gen-1-checklist]] explique pourquoi ces 102 cartes ne sont pas la même chose que les 151 espèces d'origine. J'envoie les gens vers les deux pages exprès. La confusion est courante, et le correctif est simplement les deux comptes, côte à côte. L'un compte des cartes. L'autre compte des espèces.",
-            "L'autre bout de la liste bouge quand les données bougent. [[Mega Evolution|/collections/set/me1]] est dans les données actuelles comme son propre bloc. Je le relie pour que la chronologie ait une porte récente, pas parce qu'une série nouvelle serait plus importante qu'une vieille commune. La [[page des collections|/collections]] est la même liste avec les barres d'avancement. Cette note est la liste avec les dates. Les barres disent où j'en suis. Les dates disent quand la série est sortie. [[Mega Evolution—Delta Reign|/collections/set/delta-reign]] n'est pas encore dans cette liste. J'ai écrit une page pour le classeur avant que les numéros existent, et je n'insère pas ici un compte deviné.",
+            "L'autre bout de la liste bouge quand les données bougent. [[Mega Evolution|/collections/set/me1]] est dans les données actuelles comme son propre bloc. Je le relie pour que la chronologie ait une porte récente, pas parce qu'une série nouvelle serait plus importante qu'une vieille commune. La [[page des collections|/collections]] est la même liste avec les barres d'avancement. Cette note est la liste avec les dates. Les barres disent où j'en suis. Les dates disent quand la série est sortie. [[Mega Evolution—Delta Reign|/collections/set/delta-reign]] n'est pas encore dans cette liste. J'ai écrit une page pour le classeur avant que les numéros existent, et je n'insère pas ici un compte deviné. [[Quelles séries conviennent à un premier classeur|/guides/starting-sets]] utilise les comptes de cette chronologie. [[Les cartes promo|/guides/promo-cards]] explique pourquoi une liste promo se tient à côté d'une série sans prendre ses numéros.",
           ],
         },
         {
@@ -543,7 +548,7 @@ export function frenchArticles(): ArticleCopy[] {
           id: "one-binder",
           heading: "Un classeur, exprès",
           paragraphs: [
-            "Je ne commence pas par toute l'histoire du jeu de cartes. [[Le guide long|/guides/collecting-binders]] est pour moi, plus tard, si l'enfant demande d'où viennent les autres classeurs. À la première séance j'offre un seul choix : un classeur de série pour une liste courte, ou [[le classeur de la génération 1|/collections/generation/1]] avec une carte de chaque espèce d'origine. [[La note sur la génération 1|/guides/gen-1-checklist]] est la version de ce choix que je peux expliquer en une minute. Cent cinquante et une créatures, une carte chacune, n'importe quel tirage.",
+            "Je ne commence pas par toute l'histoire du jeu de cartes. [[Le guide long|/guides/collecting-binders]] est pour moi, plus tard, si l'enfant demande d'où viennent les autres classeurs. À la première séance j'offre un seul choix : un classeur de série pour une liste courte, ou [[le classeur de la génération 1|/collections/generation/1]] avec une carte de chaque espèce d'origine. [[La note sur la génération 1|/guides/gen-1-checklist]] est la version de ce choix que je peux expliquer en une minute. Cent cinquante et une créatures, une carte chacune, n'importe quel tirage. [[Quelles séries conviennent à un premier classeur|/guides/starting-sets]] est la note plus longue sur ces listes courtes.",
             "Deux projets en même temps, c'est comme ça qu'un enfant se retrouve avec les genoux couverts de piles et aucune page finie. Je l'ai fait. La deuxième séance est pire, parce que la table a l'air d'une corvée. Un classeur veut dire que la carte suivante a une pochette évidente. L'évident est une gentillesse. Je range l'autre projet hors de la table avant qu'on s'assoie, pour ne pas avoir à dire non à une pile que j'ai moi-même laissée en vue.",
           ],
         },
@@ -585,5 +590,10 @@ export function frenchArticles(): ArticleCopy[] {
       ],
     },
     spotFakesFr,
+    raritySymbolsFr,
+    holoCardsFr,
+    promoCardsFr,
+    startingSetsFr,
+    cardKindsFr,
   ];
 }

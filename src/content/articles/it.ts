@@ -1,5 +1,10 @@
 import type { ArticleCopy } from "@/lib/articles";
 import { spotFakesIt } from "./spot-fakes/it";
+import { raritySymbolsIt } from "./rarity-symbols/it";
+import { holoCardsIt } from "./holo-cards/it";
+import { promoCardsIt } from "./promo-cards/it";
+import { startingSetsIt } from "./starting-sets/it";
+import { cardKindsIt } from "./card-kinds/it";
 
 export function italianArticles(): ArticleCopy[] {
   return [
@@ -63,7 +68,7 @@ export function italianArticles(): ArticleCopy[] {
           paragraphs: [
             "Una carta che vive in un raccoglitore riceve prima una bustina. [[Proteggere le carte|/guides/protect-cards]] parla di bustine, pagine a nove tasche, pagine a quattro, e dei posti dove non lascio un raccoglitore. Ho cominciato con una scatola di latta del supermercato. Lo scaffale umido mi ha dato la lezione. La bustina è il passaggio che non salto, nemmeno per una comune che gira in ogni scatola di bulk.",
             "[[Collezionare con un bambino|/guides/collecting-with-a-child]] è la nota che apro quando un bambino si siede al tavolo. Un raccoglitore, un lavoro, e il permesso di smettere. [[Consegnare un raccoglitore finito|/guides/donating-cards]] descrive che cosa succede quando un raccoglitore è completo e lo consegno. Consegno un raccoglitore finito, non una manciata di carte in più. La lista pubblica segna chi lo riceve e la data. Un progetto a metà resta qui.",
-            "Se dovessi lasciare un'istruzione su un foglietto, sarebbe questa. Scegliere il lavoro del raccoglitore. Aprire la lista che gli corrisponde. Mettere una bustina sulla carta che chiude un buco. Segnare la riga solo quando la carta è nella tasca. Fermarsi quando il tavolo diventa un disordine, e riprendere la volta dopo dallo stesso buco. Il resto di queste note è quell'istruzione, scritta per la domanda che mi fanno davvero: la misura delle pagine, il bulk, i 151, il Pokédex intero, il numero stampato sulla carta, il posto dove tengo i raccoglitori, un bambino al tavolo, o un raccoglitore che esce di casa.",
+            "Se dovessi lasciare un'istruzione su un foglietto, sarebbe questa. Scegliere il lavoro del raccoglitore. Aprire la lista che gli corrisponde. Mettere una bustina sulla carta che chiude un buco. Segnare la riga solo quando la carta è nella tasca. Fermarsi quando il tavolo diventa un disordine, e riprendere la volta dopo dallo stesso buco. Il resto di queste note è quell'istruzione, scritta per la domanda che mi fanno davvero: la misura delle pagine, il bulk, i 151, il Pokédex intero, il numero stampato sulla carta, il posto dove tengo i raccoglitori, un bambino al tavolo, o un raccoglitore che esce di casa. Le note successive parlano dei [[simboli di rarità|/guides/rarity-symbols]], dell'[[holo e del reverse holo|/guides/holo-cards]], delle [[carte promo|/guides/promo-cards]], dei [[set per un primo raccoglitore|/guides/starting-sets]] e delle [[carte Pokémon, Allenatore ed Energia|/guides/card-kinds]].",
           ],
         },
       ],
@@ -120,7 +125,7 @@ export function italianArticles(): ArticleCopy[] {
           heading: "Ordinare per tipo, quando il raccoglitore non è una lista",
           paragraphs: [
             "Il tipo è il simbolo in alto a destra su una carta Pokémon. [[L'aiuto del database delle carte|https://support.pokemon.com/hc/en-us/articles/360001025274-How-do-I-use-the-Trading-Card-Game-database]] lo descrive così: l'icona energia per Erba, Fuoco, Acqua e il resto. Un bambino che vuole ogni carta Acqua su una pagina ordina per tipo. Lo uso per una pila da gioco sul tavolo. Non lo uso per ordinare un raccoglitore di set. La lista è numerata, e una pagina di un solo tipo nasconde il numero che manca.",
-            "Gli Allenatori non portano quell'icona di tipo, e l'Energia base resta una pila a sé. In un pomeriggio di ordine per tipo, quelle carte hanno il mucchio, invece di finire forzate sotto una creatura. La generazione è l'altro ordine, un tratto del Pokédex, ed è già quello che fa la [[generazione 1|/collections/generation/1]]. Set, numero, tipo e generazione sono quattro domande. Ne prendo una per raccoglitore. [[Come leggo il simbolo|/guides/read-a-card]] è il modo in cui trovo l'icona prima di fidarmi della pila.",
+            "Gli Allenatori non portano quell'icona di tipo, e l'Energia base resta una pila a sé. In un pomeriggio di ordine per tipo, quelle carte hanno il mucchio, invece di finire forzate sotto una creatura. La generazione è l'altro ordine, un tratto del Pokédex, ed è già quello che fa la [[generazione 1|/collections/generation/1]]. Set, numero, tipo e generazione sono quattro domande. Ne prendo una per raccoglitore. [[Come leggo il simbolo|/guides/read-a-card]] è il modo in cui trovo l'icona prima di fidarmi della pila. [[I tre tipi di carta|/guides/card-kinds]] spiega perché Allenatori ed Energie tengono comunque la loro tasca numerata.",
           ],
         },
         {
@@ -182,7 +187,7 @@ export function italianArticles(): ArticleCopy[] {
           paragraphs: [
             "Le carte in più restano in una scatola etichettata con il nome del set, o in una sola scatola mescolata quando il mucchio è piccolo. Non è un cestino. Il raccoglitore successivo ha spesso bisogno della carta che ero pronto a lasciare andare. Le tengo asciutte, in una bustina se l'angolo è già morbido, e lontano dal pavimento.",
             "Quando un raccoglitore è finito, la storia cambia. [[Un raccoglitore finito può partire|/guides/donating-cards]] verso un bambino. Le carte in più non partono con lui. Restano e chiudono il raccoglitore dopo. Quella separazione tiene il regalo completo e tiene la lista onesta. Una manciata di doppioni accanto a un raccoglitore finito sembra generosa e arriva come un compito da finire.",
-            "La scatola stessa riceve un'etichetta noiosa: il nome del set, o «misto» se non l'ho ancora divisa. Non etichetto una scatola con una supposizione su quanto le carte potrebbero rendere in una vendita. Non ho una scatola per le carte «buone» e un contenitore per lo «scarto». Quel taglio fa sparire le comuni e lascia i buchi aperti. Una volta al mese riprendo la scatola mista, rifaccio lo smistamento per set e la riduco. L'obiettivo è un mucchio di domande più piccolo, non una vetrina più bella. Una carta di cui non mi fido non chiude una riga. [[Riconoscere un falso|/guides/spot-fakes]] è una nota a parte. La scatola del bulk è il posto delle carte ordinarie e vere, e sono quelle che voglio.",
+            "La scatola stessa riceve un'etichetta noiosa: il nome del set, o «misto» se non l'ho ancora divisa. Non etichetto una scatola con una supposizione su quanto le carte potrebbero rendere in una vendita. Non ho una scatola per le carte «buone» e un contenitore per lo «scarto». Quel taglio fa sparire le comuni e lascia i buchi aperti. Una volta al mese riprendo la scatola mista, rifaccio lo smistamento per set e la riduco. L'obiettivo è un mucchio di domande più piccolo, non una vetrina più bella. Una carta di cui non mi fido non chiude una riga. [[Riconoscere un falso|/guides/spot-fakes]] è una nota a parte. La scatola del bulk è il posto delle carte ordinarie e vere, e sono quelle che voglio. Una promo va sulla [[sua lista|/guides/promo-cards]], e una copia lucida di un numero già sistemato è [[un holo o un reverse holo|/guides/holo-cards]], non una riga nuova.",
           ],
         },
       ],
@@ -336,7 +341,7 @@ export function italianArticles(): ArticleCopy[] {
           heading: "I segni di rarità smistano male",
           paragraphs: [
             "Un cerchio, un rombo e una stella sono stati stampati sulle carte, e il senso si è mosso man mano che il gioco aggiungeva rarità. Non tengo una tabella privata di che cosa volesse dire ogni segno in ogni anno. La tabella sarebbe più lunga dello smistamento, e non mi direbbe ancora quale riga della lista è vuota. Quel lavoro lo lascio a chi scrive la storia dei simboli.",
-            "Do un'occhiata al segno solo per separare un mucchio in «facile da mettere in bustina» e «guarderò due volte prima di metterla in una tasca». È comodità, non catalogazione. [[Smistare il bulk|/guides/bulk-cards]] resta con il numero. La rarità è l'aspetto di una pagina. Il numero è il modo in cui un raccoglitore si chiude. Una stella non chiude una riga da sola.",
+            "Do un'occhiata al segno solo per separare un mucchio in «facile da mettere in bustina» e «guarderò due volte prima di metterla in una tasca». È comodità, non catalogazione. [[Smistare il bulk|/guides/bulk-cards]] resta con il numero. La rarità è l'aspetto di una pagina. Il numero è il modo in cui un raccoglitore si chiude. Una stella non chiude una riga da sola. Quando qualcuno chiede che cosa vogliono dire il cerchio, il rombo e la stella, [[i simboli di rarità|/guides/rarity-symbols]] è la nota. Un luccichio sull'immagine o intorno è [[holo e reverse holo|/guides/holo-cards]]. [[Pokémon, Allenatore ed Energia|/guides/card-kinds]] è il modo in cui distinguo i tre tipi di carta prima di fidarmi di una pila.",
           ],
         },
         {
@@ -508,7 +513,7 @@ export function italianArticles(): ArticleCopy[] {
           heading: "Da dove dico di cominciare a guardare",
           paragraphs: [
             "La [[serie Base|/collections/series/base]] è l'inizio della lista pubblicata. [[Base|/collections/set/base1]] in sé è il 9 gennaio 1999, 102 carte. [[La lista della generazione 1|/guides/gen-1-checklist]] spiega perché quelle 102 carte non sono la stessa cosa delle 151 specie originali. Mando la gente a entrambe le pagine apposta. La confusione è comune, e la correzione è semplicemente i due conteggi, uno accanto all'altro. Uno conta carte. L'altro conta specie.",
-            "L'altro capo della lista si muove quando si muovono i dati. [[Mega Evolution|/collections/set/me1]] è nei dati attuali come serie propria. Lo collego perché la cronologia abbia una porta recente, non perché un set nuovo sia più importante di una comune vecchia. La [[pagina delle collezioni|/collections]] è la stessa lista con le barre di avanzamento. Questa nota è la lista con le date. Le barre dicono a che punto sono. Le date dicono quando è uscito il set. [[Mega Evolution—Delta Reign|/collections/set/delta-reign]] non è ancora in quella lista. Ho scritto una pagina per il raccoglitore prima che i numeri esistano, e qui non inserisco un conteggio indovinato.",
+            "L'altro capo della lista si muove quando si muovono i dati. [[Mega Evolution|/collections/set/me1]] è nei dati attuali come serie propria. Lo collego perché la cronologia abbia una porta recente, non perché un set nuovo sia più importante di una comune vecchia. La [[pagina delle collezioni|/collections]] è la stessa lista con le barre di avanzamento. Questa nota è la lista con le date. Le barre dicono a che punto sono. Le date dicono quando è uscito il set. [[Mega Evolution—Delta Reign|/collections/set/delta-reign]] non è ancora in quella lista. Ho scritto una pagina per il raccoglitore prima che i numeri esistano, e qui non inserisco un conteggio indovinato. [[Quali set vanno bene per un primo raccoglitore|/guides/starting-sets]] usa i conteggi di questa cronologia. [[Le carte promo|/guides/promo-cards]] spiega perché una lista promo sta accanto a una serie senza prenderne i numeri.",
           ],
         },
         {
@@ -543,7 +548,7 @@ export function italianArticles(): ArticleCopy[] {
           id: "one-binder",
           heading: "Un raccoglitore, apposta",
           paragraphs: [
-            "Non apro con tutta la storia del gioco di carte. [[La guida lunga|/guides/collecting-binders]] è per me, più tardi, se il bambino chiede da dove vengono gli altri raccoglitori. Alla prima seduta offro una sola scelta: un raccoglitore di set per una lista corta, o [[il raccoglitore della generazione 1|/collections/generation/1]] con una carta di ogni specie originale. [[La nota sulla generazione 1|/guides/gen-1-checklist]] è la versione di quella scelta che posso spiegare in un minuto. Centocinquantuno creature, una carta ciascuna, qualsiasi stampa.",
+            "Non apro con tutta la storia del gioco di carte. [[La guida lunga|/guides/collecting-binders]] è per me, più tardi, se il bambino chiede da dove vengono gli altri raccoglitori. Alla prima seduta offro una sola scelta: un raccoglitore di set per una lista corta, o [[il raccoglitore della generazione 1|/collections/generation/1]] con una carta di ogni specie originale. [[La nota sulla generazione 1|/guides/gen-1-checklist]] è la versione di quella scelta che posso spiegare in un minuto. Centocinquantuno creature, una carta ciascuna, qualsiasi stampa. [[Quali set vanno bene per un primo raccoglitore|/guides/starting-sets]] è la nota più lunga su quelle liste corte.",
             "Due progetti insieme sono il modo in cui un bambino si ritrova con le ginocchia coperte di mucchi e nessuna pagina finita. L'ho fatto. La seconda seduta è peggio, perché il tavolo sembra un compito. Un raccoglitore vuol dire che la carta successiva ha una tasca ovvia. L'ovvio è una gentilezza. Tolgo l'altro progetto dal tavolo prima di sederci, per non dover dire di no a un mucchio che ho lasciato io in vista.",
           ],
         },
@@ -585,5 +590,10 @@ export function italianArticles(): ArticleCopy[] {
       ],
     },
     spotFakesIt,
+    raritySymbolsIt,
+    holoCardsIt,
+    promoCardsIt,
+    startingSetsIt,
+    cardKindsIt,
   ];
 }
